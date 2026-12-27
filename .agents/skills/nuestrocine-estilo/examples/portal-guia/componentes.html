@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Componentes | Sistema de Diseño Nuestro Cine MX</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231E1E1E'/><circle cx='16' cy='16' r='8' fill='%23FED530'/><circle cx='16' cy='16' r='3' fill='%231E1E1E'/></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;0,9..40,900;1,9..40,400&family=Inter:wght@400;600&family=Source+Code+Pro:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/nuestrocine-tokens.css" />
+    <link rel="stylesheet" href="assets/css/nuestrocine-ui.css" />
+    <link rel="stylesheet" href="assets/css/docs-portal.css" />
+    <script src="assets/js/nuestrocine-ui.js" defer></script>
+    <script src="assets/js/docs-portal.js" defer></script>
+  </head>
+  <body>
+    <header class="docs-header">
+      <div class="nc-contenedor docs-header__inner">
+        <a href="index.html" class="docs-brand">
+          <img src="assets/img/logo-ncmx-blanco.png" alt="Nuestro Cine MX" class="docs-brand__logo" />
+          <span class="docs-brand__tag">Sistema de Diseño v1.0</span>
+        </a>
+        <nav aria-label="Navegación principal de la guía">
+          <ul class="docs-nav">
+            <li><a href="index.html" class="docs-nav__link">Inicio</a></li>
+            <li><a href="comenzar.html" class="docs-nav__link">Comenzar</a></li>
+            <li><a href="estilos.html" class="docs-nav__link">Estilos</a></li>
+            <li><a href="componentes.html" class="docs-nav__link" aria-current="page">Componentes</a></li>
+            <li><a href="plantillas.html" class="docs-nav__link">Plantillas</a></li>
+          </ul>
+        </nav>
+        <button type="button" class="nc-btn nc-btn--secundario nc-btn--sm" data-nc-open-modal="modal-docs-search">Buscar guía</button>
+      </div>
+    </header>
+
+    <main class="nc-contenedor docs-layout">
+      <aside class="docs-sidebar" aria-label="Catálogo de Componentes">
+        <p class="docs-sidebar__title">Componentes</p>
+        <ul class="docs-sidebar__list">
+          <li><a href="#header" class="docs-sidebar__link is-active">1. Header / Navegación</a></li>
+          <li><a href="#hero" class="docs-sidebar__link">2. Hero Cinematográfico</a></li>
+          <li><a href="#tarjetas" class="docs-sidebar__link">3. Tarjetas 16:9</a></li>
+          <li><a href="#botones" class="docs-sidebar__link">4. Botones</a></li>
+          <li><a href="#badges" class="docs-sidebar__link">5. Badges y Etiquetas</a></li>
+          <li><a href="#formularios" class="docs-sidebar__link">6. Inputs y Formularios</a></li>
+          <li><a href="#interactivos" class="docs-sidebar__link">7. Filtros, Tabs, Modal y Toast</a></li>
+          <li><a href="#contenido" class="docs-sidebar__link">8. Estrellas, Reseñas y Planes</a></li>
+        </ul>
+      </aside>
+
+      <div class="docs-content">
+        <header class="docs-page-head">
+          <span class="nc-badge nc-badge--suscripcion">COMPONENTES</span>
+          <h1>Catálogo interactivo de componentes</h1>
+          <p>
+            Cada componente incluye una demostración interactiva en vivo y su fragmento HTML listo para copiar.
+          </p>
+        </header>
+
+        <!-- 1. Header -->
+        <section id="header" class="docs-section">
+          <div class="docs-section__head">
+            <h2>1. Header / Barra de navegación</h2>
+            <span class="docs-section__meta">Altura 104px · Indicador #FED530 (40×4px)</span>
+          </div>
+          <div class="docs-preview" style="padding: 16px 20px; background: #000;">
+            <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px;">
+              <img src="assets/img/logo-ncmx-blanco.png" alt="Nuestro Cine MX" style="height: 24px;" />
+              <div style="display: flex; gap: 20px; align-items: center; flex-wrap: wrap;">
+                <span style="font-weight: 700; border-bottom: 4px solid #FED530; padding-bottom: 4px;">Inicio</span>
+                <span style="color: #E6E6E6;">Largometrajes</span>
+                <span style="color: #E6E6E6;">Cortometrajes</span>
+                <span style="color: #E6E6E6;">Series</span>
+                <span style="color: #E6E6E6;">Festivales</span>
+              </div>
+              <span style="font-weight: 700;">Usuario</span>
+            </div>
+          </div>
+          <div class="docs-code">
+            <div class="docs-code__bar">
+              <span>HTML · Header</span>
+              <button type="button" class="nc-btn nc-btn--fantasma nc-btn--sm" data-copy-code>Copiar código</button>
+            </div>
+            <pre>&lt;header class="nc-header"&gt;
+  &lt;div class="nc-contenedor nc-header__inner"&gt;
+    &lt;a href="index.html"&gt;&lt;img src="assets/img/logo-ncmx-blanco.png" alt="Nuestro Cine MX" height="28" /&gt;&lt;/a&gt;
+    &lt;ul class="nc-nav"&gt;
+      &lt;li&gt;&lt;a href="#" class="nc-nav__link" aria-current="page"&gt;Inicio&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#" class="nc-nav__link"&gt;Largometrajes&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+&lt;/header&gt;</pre>
+          </div>
+        </section>
+
+        <!-- 2. Hero -->
+        <section id="hero" class="docs-section">
+          <div class="docs-section__head">
+            <h2>2. Hero Cinematográfico</h2>
+            <span class="docs-section__meta">Degradado --nc-grad-hero · Título 72px Black</span>
+          </div>
+          <div class="docs-preview" style="padding: 0; overflow: hidden; border-radius: 8px; position: relative; min-height: 240px; background: radial-gradient(circle at 75% 25%, rgba(254,213,48,0.25), #141414 68%); display: flex; align-items: flex-end;">
+            <div style="position: absolute; inset: 0; background: var(--nc-grad-hero);"></div>
+            <div style="position: relative; padding: 24px;">
+              <span class="nc-badge nc-badge--suscripcion" style="margin-bottom: 8px;">SUSCRIPCIÓN</span>
+              <h3 style="margin: 0 0 4px; font-size: 36px; font-weight: 900;">Tóxico</h3>
+              <p style="margin: 0 0 14px; color: var(--nc-text-secondary);">Saulė Bliuvaitė · Drama adolescente</p>
+              <button type="button" class="nc-btn nc-btn--primario nc-btn--sm" onclick="window.NuestroCineUI.showToast('Reproduciendo vista previa...')">▶ Reproducir</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. Tarjetas 16:9 -->
+        <section id="tarjetas" class="docs-section">
+          <div class="docs-section__head">
+            <h2>3. Tarjetas de catálogo 16:9</h2>
+            <span class="docs-section__meta">319×179px · 4 columnas · Scrim inferior</span>
+          </div>
+          <div class="docs-preview">
+            <div class="nc-grid-cards" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
+              <article class="nc-card" style="background: linear-gradient(135deg, #4a3520, #191919);">
+                <div class="nc-card__scrim">
+                  <div><span class="nc-badge nc-badge--suscripcion">SUSCRIPCIÓN</span></div>
+                  <h3 class="nc-card__title">Ciudad de ciegos</h3>
+                </div>
+              </article>
+              <article class="nc-card" style="background: linear-gradient(135deg, #27383a, #161a1d);">
+                <div class="nc-card__scrim">
+                  <div><span class="nc-badge nc-badge--renta">RENTA</span></div>
+                  <h3 class="nc-card__title">El lugar más pequeño</h3>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="docs-code">
+            <div class="docs-code__bar">
+              <span>HTML · Tarjeta 16:9</span>
+              <button type="button" class="nc-btn nc-btn--fantasma nc-btn--sm" data-copy-code>Copiar código</button>
+            </div>
+            <pre>&lt;article class="nc-card"&gt;
+  &lt;div class="nc-card__scrim"&gt;
+    &lt;div&gt;&lt;span class="nc-badge nc-badge--suscripcion"&gt;SUSCRIPCIÓN&lt;/span&gt;&lt;/div&gt;
+    &lt;h3 class="nc-card__title"&gt;Ciudad de ciegos&lt;/h3&gt;
+  &lt;/div&gt;
+&lt;/article&gt;</pre>
+          </div>
+        </section>
+
+        <!-- 4. Botones -->
+        <section id="botones" class="docs-section">
+          <div class="docs-section__head">
+            <h2>4. Botones</h2>
+            <span class="docs-section__meta">.nc-btn--primario · --secundario · --fantasma · --icono</span>
+          </div>
+          <div class="docs-preview" style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+            <button type="button" class="nc-btn nc-btn--primario">Botón primario</button>
+            <button type="button" class="nc-btn nc-btn--secundario">Secundario</button>
+            <button type="button" class="nc-btn nc-btn--fantasma">Fantasma</button>
+            <button type="button" class="nc-btn nc-btn--icono" aria-label="Reproducir">▶</button>
+            <button type="button" class="nc-btn nc-btn--primario" disabled>Deshabilitado</button>
+          </div>
+          <div class="docs-code">
+            <div class="docs-code__bar">
+              <span>HTML · Botones</span>
+              <button type="button" class="nc-btn nc-btn--fantasma nc-btn--sm" data-copy-code>Copiar código</button>
+            </div>
+            <pre>&lt;button type="button" class="nc-btn nc-btn--primario"&gt;Botón primario&lt;/button&gt;
+&lt;button type="button" class="nc-btn nc-btn--secundario"&gt;Secundario&lt;/button&gt;
+&lt;button type="button" class="nc-btn nc-btn--fantasma"&gt;Fantasma&lt;/button&gt;
+&lt;button type="button" class="nc-btn nc-btn--icono" aria-label="Reproducir"&gt;▶&lt;/button&gt;</pre>
+          </div>
+        </section>
+
+        <!-- 5. Badges y Etiquetas -->
+        <section id="badges" class="docs-section">
+          <div class="docs-section__head">
+            <h2>5. Badges de acceso y Etiquetas de género</h2>
+            <span class="docs-section__meta">#FED530 (r:5px) · #E3A73A (r:21px) · rgba(128,128,128,0.40)</span>
+          </div>
+          <div class="docs-preview" style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+            <span class="nc-badge nc-badge--suscripcion">SUSCRIPCIÓN</span>
+            <span class="nc-badge nc-badge--renta">RENTA</span>
+            <span class="nc-tag">Romance</span>
+            <span class="nc-tag">Documental</span>
+            <span class="nc-tag">Festivales</span>
+          </div>
+        </section>
+
+        <!-- 6. Formularios -->
+        <section id="formularios" class="docs-section">
+          <div class="docs-section__head">
+            <h2>6. Inputs y Formularios oscuros</h2>
+            <span class="docs-section__meta">Fondo #272727 · Altura 42px · Placeholder #9A9AB0</span>
+          </div>
+          <div class="docs-preview" style="max-width: 520px;">
+            <label for="demo-correo" class="nc-label">Correo electrónico</label>
+            <input id="demo-correo" type="email" class="nc-input" placeholder="correo@nuestrocine.mx" />
+          </div>
+        </section>
+
+        <!-- 7. Interactivos: Filtros, Tabs, Modal y Toast -->
+        <section id="interactivos" class="docs-section">
+          <div class="docs-section__head">
+            <h2>7. Filtros, Tabs, Modal y Toast</h2>
+            <span class="docs-section__meta">nuestrocine-ui.js · Atributos data-nc-*</span>
+          </div>
+          <div class="docs-preview">
+            <div class="nc-filter-bar" data-nc-filters style="margin-bottom: 20px;">
+              <button type="button" class="nc-filter-pill" aria-pressed="true">Todos</button>
+              <button type="button" class="nc-filter-pill" aria-pressed="false">Suscripción</button>
+              <button type="button" class="nc-filter-pill" aria-pressed="false">Renta</button>
+            </div>
+
+            <div data-nc-tabs style="margin-bottom: 20px;">
+              <div class="nc-tabs" role="tablist">
+                <button type="button" class="nc-tab" role="tab" data-tab="t1" aria-selected="true">Mis listas</button>
+                <button type="button" class="nc-tab" role="tab" data-tab="t2" aria-selected="false">Valoraciones</button>
+                <button type="button" class="nc-tab" role="tab" data-tab="t3" aria-selected="false">Suscripción</button>
+              </div>
+              <p data-panel="t1" style="margin: 14px 0 0; color: var(--nc-text-secondary);">Panel activo: Mis listas guardadas.</p>
+              <p data-panel="t2" hidden style="margin: 14px 0 0; color: var(--nc-text-secondary);">Panel activo: Valoraciones y reseñas con estrellas #FFD631.</p>
+              <p data-panel="t3" hidden style="margin: 14px 0 0; color: var(--nc-text-secondary);">Panel activo: Estado de suscripción mensual/anual.</p>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+              <button type="button" class="nc-btn nc-btn--secundario nc-btn--sm" onclick="window.NuestroCineUI.showToast('Notificación Toast de Nuestro Cine MX.')">
+                Lanzar Toast
+              </button>
+              <button type="button" class="nc-btn nc-btn--secundario nc-btn--sm" data-nc-open-modal="modal-docs-search">
+                Abrir Modal de Búsqueda
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 8. Estrellas, Reseñas y Planes -->
+        <section id="contenido" class="docs-section">
+          <div class="docs-section__head">
+            <h2>8. Calificación, Reseñas y Planes</h2>
+            <span class="docs-section__meta">Estrellas #FFD631 · Tarjetas #242424 / #2E2E2E</span>
+          </div>
+          <div class="docs-preview" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px;">
+            <article style="background: var(--nc-bg-surface); border: 1px solid var(--nc-border-subtle); border-radius: 8px; padding: 18px;">
+              <div style="display: flex; justify-content: space-between; margin-bottom: 6px;">
+                <strong style="font-family: var(--nc-font-meta);">Sofía Mendoza</strong>
+                <span class="nc-stars" aria-label="5 estrellas">★★★★★</span>
+              </div>
+              <p style="margin: 0 0 8px; font-family: var(--nc-font-meta); font-size: 13px; color: var(--nc-text-muted);">24/12/2026</p>
+              <p style="margin: 0; color: var(--nc-text-secondary); font-size: 15px;">Excelente catálogo de cine independiente mexicano.</p>
+            </article>
+            <article style="background: var(--nc-bg-elevated); border: 2px solid var(--nc-accent-yellow); border-radius: 12px; padding: 18px;">
+              <span class="nc-badge nc-badge--suscripcion" style="margin-bottom: 8px;">SUSCRIPCIÓN</span>
+              <h3 style="margin: 0 0 6px; font-size: 24px; font-weight: 900;">Plan Mensual</h3>
+              <p style="margin: 0; color: var(--nc-text-legal); font-size: 13px;">Todos los precios tienen IVA. Cancela cuando quieras.</p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <div id="modal-docs-search" class="nc-modal" role="dialog" aria-modal="true" aria-labelledby="titulo-docs-search" hidden>
+      <div class="nc-modal__dialog">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+          <h2 id="titulo-docs-search" style="margin: 0; font-size: 22px; font-weight: 900;">Buscar en la guía Nuestro Cine MX</h2>
+          <button type="button" class="nc-btn nc-btn--secundario nc-btn--sm" data-nc-close-modal>Cerrar (Esc)</button>
+        </div>
+        <label for="input-docs-search" class="nc-sr-only">Buscar sección, token o componente</label>
+        <input id="input-docs-search" type="search" class="nc-input" placeholder="Ej. colores, botones, tarjetas, tipografía, plantillas..." />
+        <div id="list-docs-search" style="margin-top: 10px;"></div>
+      </div>
+    </div>
+
+    <footer class="docs-footer">
+      <div class="nc-contenedor docs-footer__inner">
+        <img src="assets/img/logo-ncmx-blanco.png" alt="Nuestro Cine MX" class="docs-brand__logo" />
+        <span style="color: var(--nc-text-legal); font-size: 14px;">Nuestro Cine MX · Componentes</span>
+      </div>
+    </footer>
+  </body>
+</html>

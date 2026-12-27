@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Plantillas | Sistema de Diseño Nuestro Cine MX</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231E1E1E'/><circle cx='16' cy='16' r='8' fill='%23FED530'/><circle cx='16' cy='16' r='3' fill='%231E1E1E'/></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;0,9..40,900;1,9..40,400&family=Inter:wght@400;600&family=Source+Code+Pro:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/nuestrocine-tokens.css" />
+    <link rel="stylesheet" href="assets/css/nuestrocine-ui.css" />
+    <link rel="stylesheet" href="assets/css/docs-portal.css" />
+    <script src="assets/js/nuestrocine-ui.js" defer></script>
+    <script src="assets/js/docs-portal.js" defer></script>
+  </head>
+  <body>
+    <header class="docs-header">
+      <div class="nc-contenedor docs-header__inner">
+        <a href="index.html" class="docs-brand">
+          <img src="assets/img/logo-ncmx-blanco.png" alt="Nuestro Cine MX" class="docs-brand__logo" />
+          <span class="docs-brand__tag">Sistema de Diseño v1.0</span>
+        </a>
+        <nav aria-label="Navegación principal de la guía">
+          <ul class="docs-nav">
+            <li><a href="index.html" class="docs-nav__link">Inicio</a></li>
+            <li><a href="comenzar.html" class="docs-nav__link">Comenzar</a></li>
+            <li><a href="estilos.html" class="docs-nav__link">Estilos</a></li>
+            <li><a href="componentes.html" class="docs-nav__link">Componentes</a></li>
+            <li><a href="plantillas.html" class="docs-nav__link" aria-current="page">Plantillas</a></li>
+          </ul>
+        </nav>
+        <button type="button" class="nc-btn nc-btn--secundario nc-btn--sm" data-nc-open-modal="modal-docs-search">Buscar guía</button>
+      </div>
+    </header>
+
+    <main class="nc-contenedor docs-layout">
+      <aside class="docs-sidebar" aria-label="Plantillas disponibles">
+        <p class="docs-sidebar__title">Plantillas</p>
+        <ul class="docs-sidebar__list">
+          <li><a href="#plantilla-home" class="docs-sidebar__link is-active">1. Home / Catálogo</a></li>
+          <li><a href="#plantilla-reproduccion" class="docs-sidebar__link">2. Vista de Reproducción</a></li>
+          <li><a href="#plantilla-acceso" class="docs-sidebar__link">3. Iniciar sesión / Registro</a></li>
+          <li><a href="#plantilla-perfil" class="docs-sidebar__link">4. Perfil y Suscripciones</a></li>
+        </ul>
+      </aside>
+
+      <div class="docs-content">
+        <header class="docs-page-head">
+          <span class="nc-badge nc-badge--suscripcion">PLANTILLAS</span>
+          <h1>Plantillas completas de página</h1>
+          <p>
+            Las 4 arquitecturas maestras extraídas de Figma, conectadas directamente a sus vistas interactivas
+            en vivo dentro del proyecto <code class="docs-inline-code">nuestrocine_estilo</code>.
+          </p>
+        </header>
+
+        <section id="plantilla-home" class="docs-section">
+          <div class="docs-section__head">
+            <h2>1. Home / Catálogo de Streaming</h2>
+            <span class="docs-section__meta">Figma: Home (75:1369) · 1533px</span>
+          </div>
+          <p style="color: var(--nc-text-secondary); line-height: 1.65;">
+            Incluye barra superior fija (<code class="docs-inline-code">104px</code>), hero cinematográfico con viñeta
+            (<code class="docs-inline-code">--nc-grad-hero</code>), barra de filtros interactivos, modal de búsqueda
+            y rejilla responsiva de 4 columnas <code class="docs-inline-code">16:9</code> con badges
+            <strong>SUSCRIPCIÓN</strong> y <strong>RENTA</strong>.
+          </p>
+          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <a href="../index.html" class="nc-btn nc-btn--primario">Abrir plantilla Home en vivo →</a>
+          </div>
+        </section>
+
+        <section id="plantilla-reproduccion" class="docs-section">
+          <div class="docs-section__head">
+            <h2>2. Vista de Reproducción y Ficha Técnica</h2>
+            <span class="docs-section__meta">Figma: Vista reproduccion (75:2085)</span>
+          </div>
+          <p style="color: var(--nc-text-secondary); line-height: 1.65;">
+            Banner hero con botón Play central y reproductor en modal, barra de 4 acciones
+            (<em>Reproducir</em>, <em>Mi lista</em>, <em>Valorar</em>, <em>Compartir</em>), sinopsis a 2 columnas con
+            ficha técnica, etiquetas de género, tarjetas circulares de reparto y reseñas interactivas con estrellas
+            <code class="docs-inline-code">#FFD631</code>.
+          </p>
+          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <a href="../reproduccion.html" class="nc-btn nc-btn--primario">Abrir Vista de Reproducción →</a>
+          </div>
+        </section>
+
+        <section id="plantilla-acceso" class="docs-section">
+          <div class="docs-section__head">
+            <h2>3. Iniciar sesión y Registro</h2>
+            <span class="docs-section__meta">Figma: Iniciar sesion (75:1320) · Registro (75:1340)</span>
+          </div>
+          <p style="color: var(--nc-text-secondary); line-height: 1.65;">
+            Lienzo oscuro centrado <code class="docs-inline-code">#1E1E1E</code> con flecha de retorno, logotipo
+            centrado, conmutador <em>Iniciar sesión / Registro</em>, campos <code class="docs-inline-code">#272727</code>
+            con etiquetas <code class="docs-inline-code">DM Sans Black</code> y CTA principal en
+            <code class="docs-inline-code">#FED530</code>.
+          </p>
+          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <a href="../acceso.html" class="nc-btn nc-btn--primario">Abrir plantilla Acceso →</a>
+          </div>
+        </section>
+
+        <section id="plantilla-perfil" class="docs-section">
+          <div class="docs-section__head">
+            <h2>4. Perfil de Usuario y Suscripciones</h2>
+            <span class="docs-section__meta">Figma: Perfil (146:1805) · Pricing Plan (108:908)</span>
+          </div>
+          <p style="color: var(--nc-text-secondary); line-height: 1.65;">
+            Cabecera con avatar circular <code class="docs-inline-code">130px</code>, submenú horizontal de tabs con
+            subrayado <code class="docs-inline-code">#FED530</code> (<em>Mis listas</em>, <em>Suscripciones</em> y
+            <em>Tokens de diseño</em>), tarjetas de planes (<em>Por título</em>, <em>Mensual</em>, <em>Anual</em>)
+            y aviso de IVA en <code class="docs-inline-code">#929292</code>.
+          </p>
+          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <a href="../perfil.html" class="nc-btn nc-btn--primario">Abrir plantilla Perfil y Planes →</a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <div id="modal-docs-search" class="nc-modal" role="dialog" aria-modal="true" aria-labelledby="titulo-docs-search" hidden>
+      <div class="nc-modal__dialog">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+          <h2 id="titulo-docs-search" style="margin: 0; font-size: 22px; font-weight: 900;">Buscar en la guía Nuestro Cine MX</h2>
+          <button type="button" class="nc-btn nc-btn--secundario nc-btn--sm" data-nc-close-modal>Cerrar (Esc)</button>
+        </div>
+        <label for="input-docs-search" class="nc-sr-only">Buscar sección, token o componente</label>
+        <input id="input-docs-search" type="search" class="nc-input" placeholder="Ej. colores, botones, tarjetas, tipografía, plantillas..." />
+        <div id="list-docs-search" style="margin-top: 10px;"></div>
+      </div>
+    </div>
+
+    <footer class="docs-footer">
+      <div class="nc-contenedor docs-footer__inner">
+        <img src="assets/img/logo-ncmx-blanco.png" alt="Nuestro Cine MX" class="docs-brand__logo" />
+        <span style="color: var(--nc-text-legal); font-size: 14px;">Nuestro Cine MX · Plantillas</span>
+      </div>
+    </footer>
+  </body>
+</html>

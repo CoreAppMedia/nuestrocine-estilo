@@ -1,0 +1,271 @@
+/* ==========================================================================
+   Nuestro Cine MX — Tokens CSS y Clases Base Oficiales
+   Extraído de Figma: NUESTRO CINE (High Fidelity, 75:1315)
+   ========================================================================== */
+
+:root {
+  /* Superficies Dark Cinema */
+  --nc-bg-void: #000000;
+  --nc-bg-primary: #1E1E1E;
+  --nc-bg-surface: #242424;
+  --nc-bg-input: #272727;
+  --nc-bg-elevated: #2E2E2E;
+  --nc-bg-muted: #3D3D3D;
+
+  /* Acentos de marca */
+  --nc-accent-yellow: #FED530;
+  --nc-accent-gold: #FFD631;
+  --nc-accent-amber: #E3A73A;
+
+  /* Textos y bordes */
+  --nc-text-primary: #FFFFFF;
+  --nc-text-secondary: #E6E6E6;
+  --nc-text-soft: #F3F3F3;
+  --nc-text-muted: #B3B3B3;
+  --nc-text-subtle: #9A9AB0;
+  --nc-text-legal: #929292;
+  --nc-border-subtle: #383636;
+  --nc-tag-bg: rgba(128, 128, 128, 0.40);
+
+  /* Degradados */
+  --nc-grad-hero: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.66) 65%, #000000 100%);
+  --nc-grad-card: linear-gradient(180deg, rgba(0, 0, 0, 0) 35%, rgba(0, 0, 0, 0.92) 100%);
+
+  /* Tipografía */
+  --nc-font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --nc-font-meta: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Radios y sombras */
+  --nc-radius-xs: 3px;
+  --nc-radius-sm: 5px;
+  --nc-radius-md: 8px;
+  --nc-radius-lg: 12px;
+  --nc-radius-pill: 21px;
+  --nc-shadow-sm: 0 4px 4px rgba(0, 0, 0, 0.25);
+  --nc-shadow-lg: -2px 5px 12.7px rgba(0, 0, 0, 0.65);
+
+  /* Layout */
+  --nc-container-max: 1323px;
+  --nc-header-height: 104px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background-color: var(--nc-bg-primary);
+  color: var(--nc-text-primary);
+  font-family: var(--nc-font-sans);
+  font-feature-settings: "lnum" 1, "pnum" 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+.nc-contenedor {
+  width: min(100% - 32px, var(--nc-container-max));
+  margin-inline: auto;
+}
+
+/* Header */
+.nc-header {
+  height: var(--nc-header-height);
+  background-color: var(--nc-bg-void);
+  border-bottom: 1px solid var(--nc-border-subtle);
+  display: flex;
+  align-items: center;
+}
+
+.nc-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.nc-nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nc-nav__link {
+  color: var(--nc-text-secondary);
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 32px;
+  position: relative;
+  padding-bottom: 6px;
+}
+
+.nc-nav__link:hover,
+.nc-nav__link[aria-current="page"] {
+  color: var(--nc-text-primary);
+  font-weight: 700;
+}
+
+.nc-nav__link[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 4px;
+  background-color: var(--nc-accent-yellow);
+}
+
+/* Botones */
+.nc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 24px;
+  border-radius: var(--nc-radius-md);
+  font-family: var(--nc-font-sans);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  text-decoration: none;
+  cursor: pointer;
+  border: 0;
+  transition: transform 150ms ease, filter 150ms ease;
+}
+
+.nc-btn:focus-visible,
+.nc-input:focus-visible,
+.nc-nav__link:focus-visible {
+  outline: 2px solid var(--nc-accent-yellow);
+  outline-offset: 2px;
+}
+
+.nc-btn--primario {
+  background-color: var(--nc-accent-yellow);
+  color: var(--nc-bg-primary);
+  font-weight: 700;
+}
+
+.nc-btn--primario:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.nc-btn--secundario {
+  background-color: var(--nc-bg-elevated);
+  color: var(--nc-text-primary);
+  border: 1px solid var(--nc-border-subtle);
+}
+
+/* Badges */
+.nc-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 900;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--nc-bg-primary);
+}
+
+.nc-badge--suscripcion {
+  background-color: var(--nc-accent-yellow);
+  border-radius: var(--nc-radius-sm);
+  padding: 4px 10px;
+}
+
+.nc-badge--renta {
+  background-color: var(--nc-accent-amber);
+  border-radius: var(--nc-radius-pill);
+  padding: 4px 12px;
+}
+
+.nc-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 94px;
+  height: 24px;
+  padding: 0 12px;
+  background-color: var(--nc-tag-bg);
+  color: var(--nc-text-primary);
+  border-radius: var(--nc-radius-xs);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Inputs */
+.nc-input {
+  width: 100%;
+  height: 42px;
+  padding: 0 14px;
+  background-color: var(--nc-bg-input);
+  color: var(--nc-text-primary);
+  border: 1px solid transparent;
+  border-radius: var(--nc-radius-sm);
+  font-family: var(--nc-font-sans);
+  font-size: 16px;
+}
+
+.nc-input::placeholder {
+  color: var(--nc-text-subtle);
+}
+
+/* Grid 4 columnas de tarjetas 16:9 */
+.nc-grid-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.nc-card {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--nc-radius-md);
+  overflow: hidden;
+  background-color: var(--nc-bg-surface);
+  box-shadow: var(--nc-shadow-sm);
+}
+
+.nc-card__scrim {
+  position: absolute;
+  inset: 0;
+  background: var(--nc-grad-card);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 12px;
+}
+
+.nc-card__title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 900;
+  line-height: 20px;
+  color: var(--nc-text-primary);
+}
+
+@media (max-width: 1024px) {
+  .nc-grid-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .nc-nav {
+    display: none;
+  }
+}
+
+@media (max-width: 576px) {
+  .nc-grid-cards {
+    grid-template-columns: 1fr;
+  }
+}

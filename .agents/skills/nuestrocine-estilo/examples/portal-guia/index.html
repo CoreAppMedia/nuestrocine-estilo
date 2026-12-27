@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sistema de Diseño Nuestro Cine MX | Guía Maestra v1.0.0</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231E1E1E'/><circle cx='16' cy='16' r='8' fill='%23FED530'/><circle cx='16' cy='16' r='3' fill='%231E1E1E'/></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;0,9..40,900;1,9..40,400&family=Inter:wght@400;600&family=Source+Code+Pro:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/nuestrocine-tokens.css" />
+    <link rel="stylesheet" href="assets/css/nuestrocine-ui.css" />
+    <link rel="stylesheet" href="assets/css/docs-portal.css" />
+    <script src="assets/js/nuestrocine-ui.js" defer></script>
+    <script src="assets/js/docs-portal.js" defer></script>
+  </head>
+  <body>
+    <header class="docs-header">
+      <div class="nc-contenedor docs-header__inner">
+        <a href="index.html" class="docs-brand">
+          <img src="assets/img/logo-ncmx-blanco.png" alt="Nuestro Cine MX" class="docs-brand__logo" />
+          <span class="docs-brand__tag">Sistema de Diseño v1.0</span>
+        </a>
+
+        <nav aria-label="Navegación principal de la guía">
+          <ul class="docs-nav">
+            <li><a href="index.html" class="docs-nav__link" aria-current="page">Inicio</a></li>
+            <li><a href="comenzar.html" class="docs-nav__link">Comenzar</a></li>
+            <li><a href="estilos.html" class="docs-nav__link">Estilos</a></li>
+            <li><a href="componentes.html" class="docs-nav__link">Componentes</a></li>
+            <li><a href="plantillas.html" class="docs-nav__link">Plantillas</a></li>
+          </ul>
+        </nav>
+
+        <button type="button" class="nc-btn nc-btn--secundario nc-btn--sm" data-nc-open-modal="modal-docs-search">
+          Buscar guía
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero del portal -->
+      <section class="docs-hero">
+        <div class="nc-contenedor">
+          <span class="nc-badge nc-badge--suscripcion" style="margin-bottom: 14px;">GUÍA MAESTRA · DARK CINEMA</span>
+          <h1 style="margin: 0 0 14px; font-size: clamp(36px, 4.8vw, 60px); line-height: 1.08; font-weight: 900; max-width: 820px;">
+            Sistema de Diseño de Nuestro Cine MX
+          </h1>
+          <p style="margin: 0 0 28px; font-size: 19px; line-height: 1.6; color: var(--nc-text-secondary); max-width: 720px;">
+            Estándar visual, tokens CSS, tipografía, componentes accesibles y plantillas listas para producción,
+            extraídos directamente de las 38 pantallas <strong>High Fidelity</strong> de Figma para construir
+            experiencias cinematográficas coherentes.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 14px;">
+            <a href="comenzar.html" class="nc-btn nc-btn--primario">Comenzar ahora</a>
+            <a href="componentes.html" class="nc-btn nc-btn--secundario">Explorar componentes</a>
+            <a href="../index.html" class="nc-btn nc-btn--fantasma">Ver demo en vivo →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Los 4 pilares (espejo de snd.gob.mx) -->
+      <section class="nc-contenedor" style="padding: 56px 0;">
+        <div style="margin-bottom: 28px;">
+          <h2 style="margin: 0 0 8px; font-size: 32px; font-weight: 900;">Secciones de la guía maestra</h2>
+          <p style="margin: 0; color: var(--nc-text-secondary);">
+            Organizada bajo la misma arquitectura clara del Sistema Nacional de Diseño, adaptada a la identidad oscura cinematográfica de Nuestro Cine MX.
+          </p>
+        </div>
+
+        <div class="docs-pillars">
+          <article class="docs-pillar-card">
+            <div>
+              <span class="nc-tag" style="margin-bottom: 12px;">01 · Inicio rápido</span>
+              <h3 style="margin: 0 0 8px; font-size: 22px; font-weight: 900;">Comenzar</h3>
+              <p style="margin: 0; color: var(--nc-text-secondary); line-height: 1.55;">
+                Instalación de fuentes <code class="docs-inline-code">DM Sans</code> e <code class="docs-inline-code">Inter</code>, hojas CSS/JS base, plantilla inicial, reglas no negociables y uso de la skill.
+              </p>
+            </div>
+            <a href="comenzar.html" class="nc-btn nc-btn--primario nc-btn--sm">Ir a Comenzar</a>
+          </article>
+
+          <article class="docs-pillar-card">
+            <div>
+              <span class="nc-tag" style="margin-bottom: 12px;">02 · Fundamentos</span>
+              <h3 style="margin: 0 0 8px; font-size: 22px; font-weight: 900;">Estilos</h3>
+              <p style="margin: 0; color: var(--nc-text-secondary); line-height: 1.55;">
+                Paleta Dark Cinema (<code class="docs-inline-code">#1E1E1E</code>, <code class="docs-inline-code">#FED530</code>), degradados, escala tipográfica, retícula de 12/4 columnas, radios y sombras.
+              </p>
+            </div>
+            <a href="estilos.html" class="nc-btn nc-btn--secundario nc-btn--sm">Ver Estilos</a>
+          </article>
+
+          <article class="docs-pillar-card">
+            <div>
+              <span class="nc-tag" style="margin-bottom: 12px;">03 · Librería UI</span>
+              <h3 style="margin: 0 0 8px; font-size: 22px; font-weight: 900;">Componentes</h3>
+              <p style="margin: 0; color: var(--nc-text-secondary); line-height: 1.55;">
+                Header de <code class="docs-inline-code">104px</code>, Hero, tarjetas <code class="docs-inline-code">16:9</code>, botones, badges, inputs, filtros, tabs, modales, toasts y reseñas con código copiable.
+              </p>
+            </div>
+            <a href="componentes.html" class="nc-btn nc-btn--secundario nc-btn--sm">Ver Componentes</a>
+          </article>
+
+          <article class="docs-pillar-card">
+            <div>
+              <span class="nc-tag" style="margin-bottom: 12px;">04 · Vistas</span>
+              <h3 style="margin: 0 0 8px; font-size: 22px; font-weight: 900;">Plantillas</h3>
+              <p style="margin: 0; color: var(--nc-text-secondary); line-height: 1.55;">
+                Estructuras completas listas para copiar: Home de streaming, Vista de Reproducción, Iniciar sesión/Registro y Perfil con Suscripciones.
+              </p>
+            </div>
+            <a href="plantillas.html" class="nc-btn nc-btn--secundario nc-btn--sm">Ver Plantillas</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Principios de diseño -->
+      <section class="nc-contenedor" style="padding: 0 0 64px;">
+        <div class="docs-section">
+          <div class="docs-section__head">
+            <h2>Principios del Sistema Visual Nuestro Cine MX</h2>
+            <span class="docs-section__meta">Figma High Fidelity · 38 pantallas · 1533px</span>
+          </div>
+          <div class="docs-rules-grid">
+            <div class="docs-rule docs-rule--do">
+              <h3 style="margin: 0 0 8px; font-size: 18px; font-weight: 900; color: #35C759;">Qué sí hacer (Do)</h3>
+              <ul style="margin: 0; padding-left: 18px; color: var(--nc-text-secondary); line-height: 1.7;">
+                <li>Usar <code class="docs-inline-code">#1E1E1E</code> como lienzo base y <code class="docs-inline-code">#000000</code> en encabezados y viñetas.</li>
+                <li>Reservar <code class="docs-inline-code">#FED530</code> para CTAs principales, indicador activo y badge <strong>SUSCRIPCIÓN</strong>, siempre con texto oscuro <code class="docs-inline-code">#1E1E1E</code>.</li>
+                <li>Aplicar scrim inferior (<code class="docs-inline-code">--nc-grad-card</code>) en todas las tarjetas <code class="docs-inline-code">16:9</code>.</li>
+              </ul>
+            </div>
+            <div class="docs-rule docs-rule--dont">
+              <h3 style="margin: 0 0 8px; font-size: 18px; font-weight: 900; color: #E5484D;">Qué evitar (Don't)</h3>
+              <ul style="margin: 0; padding-left: 18px; color: var(--nc-text-secondary); line-height: 1.7;">
+                <li>No usar texto blanco sobre botones amarillos <code class="docs-inline-code">#FED530</code> (incumple contraste WCAG).</li>
+                <li>No cambiar la proporción <code class="docs-inline-code">16:9</code> de las tarjetas de catálogo ni omitir foco visible de teclado.</li>
+                <li>No mezclar fuentes externas fuera de <code class="docs-inline-code">DM Sans</code> e <code class="docs-inline-code">Inter</code>.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Modal buscador de la guía -->
+    <div id="modal-docs-search" class="nc-modal" role="dialog" aria-modal="true" aria-labelledby="titulo-docs-search" hidden>
+      <div class="nc-modal__dialog">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+          <h2 id="titulo-docs-search" style="margin: 0; font-size: 22px; font-weight: 900;">Buscar en la guía Nuestro Cine MX</h2>
+          <button type="button" class="nc-btn nc-btn--secundario nc-btn--sm" data-nc-close-modal>Cerrar (Esc)</button>
+        </div>
+        <label for="input-docs-search" class="nc-sr-only">Buscar sección, token o componente</label>
+        <input id="input-docs-search" type="search" class="nc-input" placeholder="Ej. colores, botones, tarjetas, tipografía, plantillas..." />
+        <div id="list-docs-search" style="margin-top: 10px;"></div>
+      </div>
+    </div>
+
+    <footer class="docs-footer">
+      <div class="nc-contenedor docs-footer__inner">
+        <div style="display: flex; align-items: center; gap: 14px;">
+          <img src="assets/img/logo-ncmx-blanco.png" alt="Nuestro Cine MX" class="docs-brand__logo" />
+          <span style="color: var(--nc-text-legal); font-size: 14px;">Guía Maestra del Sistema de Diseño · v1.0.0</span>
+        </div>
+        <span style="color: var(--nc-text-legal); font-size: 14px;">Skill vinculada: <code class="docs-inline-code">.agents/skills/nuestrocine-estilo/</code></span>
+      </div>
+    </footer>
+  </body>
+</html>

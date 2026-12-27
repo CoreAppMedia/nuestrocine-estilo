@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Comenzar | Sistema de Diseño Nuestro Cine MX</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231E1E1E'/><circle cx='16' cy='16' r='8' fill='%23FED530'/><circle cx='16' cy='16' r='3' fill='%231E1E1E'/></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;0,9..40,900;1,9..40,400&family=Inter:wght@400;600&family=Source+Code+Pro:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/nuestrocine-tokens.css" />
+    <link rel="stylesheet" href="assets/css/nuestrocine-ui.css" />
+    <link rel="stylesheet" href="assets/css/docs-portal.css" />
+    <script src="assets/js/nuestrocine-ui.js" defer></script>
+    <script src="assets/js/docs-portal.js" defer></script>
+  </head>
+  <body>
+    <header class="docs-header">
+      <div class="nc-contenedor docs-header__inner">
+        <a href="index.html" class="docs-brand">
+          <img src="assets/img/logo-ncmx-blanco.png" alt="Nuestro Cine MX" class="docs-brand__logo" />
+          <span class="docs-brand__tag">Sistema de Diseño v1.0</span>
+        </a>
+        <nav aria-label="Navegación principal de la guía">
+          <ul class="docs-nav">
+            <li><a href="index.html" class="docs-nav__link">Inicio</a></li>
+            <li><a href="comenzar.html" class="docs-nav__link" aria-current="page">Comenzar</a></li>
+            <li><a href="estilos.html" class="docs-nav__link">Estilos</a></li>
+            <li><a href="componentes.html" class="docs-nav__link">Componentes</a></li>
+            <li><a href="plantillas.html" class="docs-nav__link">Plantillas</a></li>
+          </ul>
+        </nav>
+        <button type="button" class="nc-btn nc-btn--secundario nc-btn--sm" data-nc-open-modal="modal-docs-search">Buscar guía</button>
+      </div>
+    </header>
+
+    <main class="nc-contenedor docs-layout">
+      <aside class="docs-sidebar" aria-label="Secciones de Comenzar">
+        <p class="docs-sidebar__title">Comenzar</p>
+        <ul class="docs-sidebar__list">
+          <li><a href="#instalacion" class="docs-sidebar__link is-active">1. Instalación rápida</a></li>
+          <li><a href="#plantilla-base" class="docs-sidebar__link">2. Plantilla HTML base</a></li>
+          <li><a href="#convenciones" class="docs-sidebar__link">3. Convenciones .nc-*</a></li>
+          <li><a href="#reglas" class="docs-sidebar__link">4. Reglas y Accesibilidad</a></li>
+          <li><a href="#uso-skill" class="docs-sidebar__link">5. Uso con la Skill</a></li>
+        </ul>
+      </aside>
+
+      <div class="docs-content">
+        <header class="docs-page-head">
+          <span class="nc-badge nc-badge--suscripcion">COMENZAR</span>
+          <h1>Guía de arranque rápido</h1>
+          <p>
+            Todo lo necesario para integrar la identidad visual Dark Cinema de Nuestro Cine MX en cualquier
+            proyecto web estático o basado en componentes.
+          </p>
+        </header>
+
+        <section id="instalacion" class="docs-section">
+          <div class="docs-section__head">
+            <h2>1. Instalación de fuentes y librería CSS/JS</h2>
+            <span class="docs-section__meta">DM Sans + Inter + Tokens</span>
+          </div>
+          <p style="color: var(--nc-text-secondary); line-height: 1.65;">
+            Incluye las tipografías oficiales desde Google Fonts y enlaza en orden: primero
+            <code class="docs-inline-code">nuestrocine-tokens.css</code>, después
+            <code class="docs-inline-code">nuestrocine-ui.css</code> y el script opcional
+            <code class="docs-inline-code">nuestrocine-ui.js</code>.
+          </p>
+          <div class="docs-code">
+            <div class="docs-code__bar">
+              <span>HTML · &lt;head&gt;</span>
+              <button type="button" class="nc-btn nc-btn--fantasma nc-btn--sm" data-copy-code>Copiar código</button>
+            </div>
+            <pre>&lt;link rel="preconnect" href="https://fonts.googleapis.com" /&gt;
+&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /&gt;
+&lt;link
+  href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;0,9..40,900;1,9..40,400&amp;family=Inter:wght@400;600&amp;display=swap"
+  rel="stylesheet"
+/&gt;
+&lt;link rel="stylesheet" href="assets/css/nuestrocine-tokens.css" /&gt;
+&lt;link rel="stylesheet" href="assets/css/nuestrocine-ui.css" /&gt;
+&lt;script src="assets/js/nuestrocine-ui.js" defer&gt;&lt;/script&gt;</pre>
+          </div>
+        </section>
+
+        <section id="plantilla-base" class="docs-section">
+          <div class="docs-section__head">
+            <h2>2. Plantilla HTML base</h2>
+            <span class="docs-section__meta">Flex column · Sticky footer</span>
+          </div>
+          <p style="color: var(--nc-text-secondary); line-height: 1.65;">
+            La hoja base aplica <code class="docs-inline-code">display: flex; flex-direction: column; min-height: 100vh</code>
+            al <code class="docs-inline-code">body</code> y <code class="docs-inline-code">flex: 1 0 auto</code> al
+            <code class="docs-inline-code">main</code> para garantizar que el footer permanezca siempre al final sin solaparse.
+          </p>
+          <div class="docs-code">
+            <div class="docs-code__bar">
+              <span>HTML · Estructura mínima</span>
+              <button type="button" class="nc-btn nc-btn--fantasma nc-btn--sm" data-copy-code>Copiar código</button>
+            </div>
+            <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+  &lt;head&gt;
+    &lt;meta charset="utf-8" /&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1" /&gt;
+    &lt;title&gt;Mi vista | Nuestro Cine MX&lt;/title&gt;
+    &lt;link rel="stylesheet" href="assets/css/nuestrocine-tokens.css" /&gt;
+    &lt;link rel="stylesheet" href="assets/css/nuestrocine-ui.css" /&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;header class="nc-header"&gt;...&lt;/header&gt;
+    &lt;main class="nc-contenedor"&gt;
+      &lt;h1&gt;Título principal&lt;/h1&gt;
+    &lt;/main&gt;
+    &lt;footer class="nc-footer"&gt;...&lt;/footer&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</pre>
+          </div>
+        </section>
+
+        <section id="convenciones" class="docs-section">
+          <div class="docs-section__head">
+            <h2>3. Convenciones de prefijos y tokens</h2>
+            <span class="docs-section__meta">Prefijo .nc-* y --nc-*</span>
+          </div>
+          <div class="docs-table-wrap">
+            <table class="docs-table">
+              <thead>
+                <tr>
+                  <th>Capa</th>
+                  <th>Convención</th>
+                  <th>Ejemplo</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Tokens CSS</td>
+                  <td><code class="docs-inline-code">--nc-&lt;categoria&gt;-&lt;rol&gt;</code></td>
+                  <td><code class="docs-inline-code">--nc-bg-primary</code>, <code class="docs-inline-code">--nc-accent-yellow</code></td>
+                </tr>
+                <tr>
+                  <td>Componentes UI</td>
+                  <td><code class="docs-inline-code">.nc-&lt;bloque&gt;__&lt;elemento&gt;--&lt;modificador&gt;</code></td>
+                  <td><code class="docs-inline-code">.nc-btn--primario</code>, <code class="docs-inline-code">.nc-badge--renta</code></td>
+                </tr>
+                <tr>
+                  <td>Interactividad JS</td>
+                  <td>Atributos <code class="docs-inline-code">data-nc-*</code></td>
+                  <td><code class="docs-inline-code">data-nc-tabs</code>, <code class="docs-inline-code">data-nc-open-modal</code></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="reglas" class="docs-section">
+          <div class="docs-section__head">
+            <h2>4. Reglas no negociables y accesibilidad</h2>
+            <span class="docs-section__meta">WCAG AA / AAA en Dark Mode</span>
+          </div>
+          <ul style="margin: 0; padding-left: 20px; color: var(--nc-text-secondary); line-height: 1.8;">
+            <li>Un único <code class="docs-inline-code">&lt;h1&gt;</code> por vista y jerarquía secuencial (<code class="docs-inline-code">h1 → h2 → h3</code>).</li>
+            <li>Contraste mínimo: <code class="docs-inline-code">#1E1E1E</code> sobre <code class="docs-inline-code">#FED530</code> (ratio &gt; 11:1) y <code class="docs-inline-code">#FFFFFF</code>/<code class="docs-inline-code">#E6E6E6</code> sobre <code class="docs-inline-code">#1E1E1E</code> (ratio &gt; 12:1).</li>
+            <li>Foco visible de teclado (<code class="docs-inline-code">outline: 2px solid #FED530</code>) en todos los controles interactivos.</li>
+            <li>Modales con <code class="docs-inline-code">role="dialog"</code>, <code class="docs-inline-code">aria-modal="true"</code> y cierre con tecla <code class="docs-inline-code">Escape</code>.</li>
+          </ul>
+        </section>
+
+        <section id="uso-skill" class="docs-section">
+          <div class="docs-section__head">
+            <h2>5. Integración con la Skill <code class="docs-inline-code">nuestrocine-estilo</code></h2>
+            <span class="docs-section__meta">.agents/skills/nuestrocine-estilo/</span>
+          </div>
+          <p style="color: var(--nc-text-secondary); line-height: 1.65;">
+            Para reutilizar este sistema en cualquier nuevo repositorio, descomprime
+            <code class="docs-inline-code">nuestrocine-estilo-skill.zip</code> dentro de
+            <code class="docs-inline-code">.agents/skills/</code>:
+          </p>
+          <div class="docs-code">
+            <div class="docs-code__bar">
+              <span>Terminal · Instalación portátil</span>
+              <button type="button" class="nc-btn nc-btn--fantasma nc-btn--sm" data-copy-code>Copiar código</button>
+            </div>
+            <pre>mkdir -p .agents/skills &amp;&amp; unzip nuestrocine-estilo-skill.zip -d .agents/skills/</pre>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <div id="modal-docs-search" class="nc-modal" role="dialog" aria-modal="true" aria-labelledby="titulo-docs-search" hidden>
+      <div class="nc-modal__dialog">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+          <h2 id="titulo-docs-search" style="margin: 0; font-size: 22px; font-weight: 900;">Buscar en la guía Nuestro Cine MX</h2>
+          <button type="button" class="nc-btn nc-btn--secundario nc-btn--sm" data-nc-close-modal>Cerrar (Esc)</button>
+        </div>
+        <label for="input-docs-search" class="nc-sr-only">Buscar sección, token o componente</label>
+        <input id="input-docs-search" type="search" class="nc-input" placeholder="Ej. colores, botones, tarjetas, tipografía, plantillas..." />
+        <div id="list-docs-search" style="margin-top: 10px;"></div>
+      </div>
+    </div>
+
+    <footer class="docs-footer">
+      <div class="nc-contenedor docs-footer__inner">
+        <img src="assets/img/logo-ncmx-blanco.png" alt="Nuestro Cine MX" class="docs-brand__logo" />
+        <span style="color: var(--nc-text-legal); font-size: 14px;">Nuestro Cine MX · Comenzar</span>
+      </div>
+    </footer>
+  </body>
+</html>

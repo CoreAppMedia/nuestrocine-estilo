@@ -1,0 +1,56 @@
+/* ==========================================================================
+   Nuestro Cine MX — Tokens Oficiales CSS (v1.0.0)
+   Fuente: Figma "NUESTRO CINE" (High Fidelity, 75:1315)
+   ========================================================================== */
+
+:root {
+  /* 1. Superficies Dark Cinema */
+  --nc-bg-void: #000000;
+  --nc-bg-primary: #1E1E1E;
+  --nc-bg-surface: #242424;
+  --nc-bg-input: #272727;
+  --nc-bg-elevated: #2E2E2E;
+  --nc-bg-muted: #3D3D3D;
+
+  /* 2. Acentos de marca */
+  --nc-accent-yellow: #FED530;
+  --nc-accent-gold: #FFD631;
+  --nc-accent-amber: #E3A73A;
+
+  /* 3. Textos, etiquetas y bordes */
+  --nc-text-primary: #FFFFFF;
+  --nc-text-secondary: #E6E6E6;
+  --nc-text-soft: #F3F3F3;
+  --nc-text-muted: #B3B3B3;
+  --nc-text-subtle: #9A9AB0;
+  --nc-text-legal: #929292;
+  --nc-text-danger-muted: #999999;
+  --nc-border-subtle: #383636;
+  --nc-border-dark: #333333;
+  --nc-tag-bg: rgba(128, 128, 128, 0.40);
+
+  /* 4. Degradados cinematográficos */
+  --nc-grad-hero: linear-gradient(180deg, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0.66) 65%, #000000 100%);
+  --nc-grad-card: linear-gradient(180deg, rgba(0, 0, 0, 0) 32%, rgba(0, 0, 0, 0.94) 100%);
+
+  /* 5. Tipografía */
+  --nc-font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --nc-font-meta: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --nc-font-mono: "Source Code Pro", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* 6. Radios de borde */
+  --nc-radius-xs: 3px;
+  --nc-radius-sm: 5px;
+  --nc-radius-md: 8px;
+  --nc-radius-lg: 12px;
+  --nc-radius-pill: 21px;
+
+  /* 7. Sombras */
+  --nc-shadow-sm: 0 4px 4px rgba(0, 0, 0, 0.25);
+  --nc-shadow-lg: -2px 5px 12.7px rgba(0, 0, 0, 0.65);
+
+  /* 8. Layout y movimiento */
+  --nc-container-max: 1323px;
+  --nc-header-height: 88px;
+  --nc-transition: 180ms ease;
+}

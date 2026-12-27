@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Perfil, Suscripciones y Tokens | Nuestro Cine MX</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231E1E1E'/><circle cx='16' cy='16' r='8' fill='%23FED530'/><circle cx='16' cy='16' r='3' fill='%231E1E1E'/></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;0,9..40,900;1,9..40,400&family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/maestro.css" />
+    <script src="assets/js/maestro.js" defer></script>
+  </head>
+  <body>
+    <header class="nc-header">
+      <div class="nc-contenedor nc-header__inner">
+        <a href="index.html" class="nc-logo">
+          <span>NUESTRO CINE</span>
+          <span class="nc-logo__eye" aria-hidden="true">◉</span>
+          <span>MX</span>
+        </a>
+        <nav aria-label="Navegación principal">
+          <ul class="nc-nav">
+            <li><a href="index.html" class="nc-nav__link">Inicio</a></li>
+            <li><a href="reproduccion.html" class="nc-nav__link">Reproducción</a></li>
+            <li><a href="acceso.html" class="nc-nav__link">Acceso</a></li>
+            <li><a href="perfil.html" class="nc-nav__link" aria-current="page">Perfil y Tokens</a></li>
+          </ul>
+        </nav>
+        <div class="nc-header__actions">
+          <a href="acceso.html" class="nc-btn nc-btn--primario" style="min-height: 38px; padding: 0 16px;">Cambiar cuenta</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="nc-contenedor nc-section">
+      <!-- Cabecera de Perfil (Avatar 130px + Nombre) -->
+      <header style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px; margin-bottom: 32px;">
+        <div class="nc-avatar nc-avatar--lg" aria-hidden="true">OV</div>
+        <div>
+          <h1 style="margin: 0 0 6px; font-size: 32px; font-weight: 700;">Óscar Valdés</h1>
+          <p style="margin: 0; color: var(--nc-text-muted);">Suscripción activa · Perfil cinematográfico</p>
+        </div>
+      </header>
+
+      <!-- Submenú horizontal (sub menu de Figma) -->
+      <div class="nc-tabs" role="tablist" aria-label="Secciones de perfil y sistema de diseño">
+        <button type="button" class="nc-tab" role="tab" data-tab="listas" aria-selected="true">Mis listas</button>
+        <button type="button" class="nc-tab" role="tab" data-tab="planes" aria-selected="false">Suscripciones</button>
+        <button type="button" class="nc-tab" role="tab" data-tab="tokens" aria-selected="false">Tokens de diseño</button>
+      </div>
+
+      <!-- Panel 1: Mis listas -->
+      <section class="nc-tab-panel" data-panel="listas" role="tabpanel">
+        <h2 class="nc-section__title" style="margin-bottom: 20px;">Mis listas guardadas</h2>
+        <div class="nc-grid-cards">
+          <article class="nc-card">
+            <div class="nc-card__poster" style="background: linear-gradient(135deg, #4a3520 0%, #1c1a17 100%);"></div>
+            <a href="reproduccion.html" class="nc-card__link">
+              <div class="nc-card__top"><span class="nc-badge nc-badge--suscripcion">SUSCRIPCIÓN</span></div>
+              <div>
+                <h3 class="nc-card__title">Favoritas Ariel 2026</h3>
+                <p class="nc-card__meta">12 películas</p>
+              </div>
+            </a>
+          </article>
+          <article class="nc-card">
+            <div class="nc-card__poster" style="background: linear-gradient(135deg, #1f3d36 0%, #131a18 100%);"></div>
+            <a href="reproduccion.html" class="nc-card__link">
+              <div class="nc-card__top"><span class="nc-badge nc-badge--renta">RENTA</span></div>
+              <div>
+                <h3 class="nc-card__title">Documental Mexicano</h3>
+                <p class="nc-card__meta">8 títulos</p>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Panel 2: Planes de suscripción (Pricing Plan) -->
+      <section class="nc-tab-panel" data-panel="planes" role="tabpanel" hidden>
+        <h2 class="nc-section__title" style="margin-bottom: 20px;">Planes de suscripción</h2>
+        <div class="nc-pricing-grid">
+          <article class="nc-pricing-card">
+            <div>
+              <span class="nc-badge nc-badge--renta" style="margin-bottom: 12px;">RENTA</span>
+              <h3 style="margin: 0 0 8px; font-size: 32px; font-weight: 900;">Por título</h3>
+              <p style="margin: 0; color: var(--nc-text-secondary);">Acceso por 48 horas a estrenos seleccionados y festivales.</p>
+            </div>
+            <button type="button" class="nc-btn nc-btn--secundario nc-btn--full" data-plan-cta="Renta por título">Explorar rentas</button>
+          </article>
+
+          <article class="nc-pricing-card nc-pricing-card--featured">
+            <div>
+              <span class="nc-badge nc-badge--suscripcion" style="margin-bottom: 12px;">SUSCRIPCIÓN</span>
+              <h3 style="margin: 0 0 8px; font-size: 32px; font-weight: 900;">Mensual</h3>
+              <p style="margin: 0; color: var(--nc-text-secondary);">Catálogo completo de largometrajes, cortometrajes, series y colecciones sin anuncios.</p>
+            </div>
+            <button type="button" class="nc-btn nc-btn--primario nc-btn--full" data-plan-cta="Plan Mensual">Elegir plan mensual</button>
+          </article>
+
+          <article class="nc-pricing-card">
+            <div>
+              <span class="nc-badge nc-badge--suscripcion" style="margin-bottom: 12px;">ANUAL</span>
+              <h3 style="margin: 0 0 8px; font-size: 32px; font-weight: 900;">Anual</h3>
+              <p style="margin: 0; color: var(--nc-text-secondary);">Ahorra dos meses al año con acceso total a muestras y festivales.</p>
+            </div>
+            <button type="button" class="nc-btn nc-btn--secundario nc-btn--full" data-plan-cta="Plan Anual">Elegir plan anual</button>
+          </article>
+        </div>
+        <p style="text-align: center; color: var(--nc-text-legal); margin-top: 24px;">
+          Todos los precios tienen IVA. Cancela cuando quieras.
+        </p>
+      </section>
+
+      <!-- Panel 3: Muestrario interactivo de Tokens de Figma -->
+      <section class="nc-tab-panel" data-panel="tokens" role="tabpanel" hidden>
+        <h2 class="nc-section__title" style="margin-bottom: 8px;">Tokens extraídos de Figma (clic para copiar)</h2>
+        <p style="margin: 0 0 20px; color: var(--nc-text-muted);">Paleta Dark Cinema, acentos amarillos y tipografía DM Sans + Inter.</p>
+
+        <div class="nc-swatch-grid">
+          <button type="button" class="nc-swatch" data-copy="var(--nc-bg-void) /* #000000 */"><span class="nc-swatch__chip" style="background: #000000;"></span><span class="nc-swatch__info"><strong>--nc-bg-void</strong><span style="color: var(--nc-text-muted);">#000000</span></span></button>
+          <button type="button" class="nc-swatch" data-copy="var(--nc-bg-primary) /* #1E1E1E */"><span class="nc-swatch__chip" style="background: #1E1E1E;"></span><span class="nc-swatch__info"><strong>--nc-bg-primary</strong><span style="color: var(--nc-text-muted);">#1E1E1E</span></span></button>
+          <button type="button" class="nc-swatch" data-copy="var(--nc-bg-surface) /* #242424 */"><span class="nc-swatch__chip" style="background: #242424;"></span><span class="nc-swatch__info"><strong>--nc-bg-surface</strong><span style="color: var(--nc-text-muted);">#242424</span></span></button>
+          <button type="button" class="nc-swatch" data-copy="var(--nc-bg-input) /* #272727 */"><span class="nc-swatch__chip" style="background: #272727;"></span><span class="nc-swatch__info"><strong>--nc-bg-input</strong><span style="color: var(--nc-text-muted);">#272727</span></span></button>
+          <button type="button" class="nc-swatch" data-copy="var(--nc-bg-elevated) /* #2E2E2E */"><span class="nc-swatch__chip" style="background: #2E2E2E;"></span><span class="nc-swatch__info"><strong>--nc-bg-elevated</strong><span style="color: var(--nc-text-muted);">#2E2E2E</span></span></button>
+          <button type="button" class="nc-swatch" data-copy="var(--nc-accent-yellow) /* #FED530 */"><span class="nc-swatch__chip" style="background: #FED530;"></span><span class="nc-swatch__info"><strong>--nc-accent-yellow</strong><span style="color: var(--nc-text-muted);">#FED530</span></span></button>
+          <button type="button" class="nc-swatch" data-copy="var(--nc-accent-gold) /* #FFD631 */"><span class="nc-swatch__chip" style="background: #FFD631;"></span><span class="nc-swatch__info"><strong>--nc-accent-gold</strong><span style="color: var(--nc-text-muted);">#FFD631</span></span></button>
+          <button type="button" class="nc-swatch" data-copy="var(--nc-accent-amber) /* #E3A73A */"><span class="nc-swatch__chip" style="background: #E3A73A;"></span><span class="nc-swatch__info"><strong>--nc-accent-amber</strong><span style="color: var(--nc-text-muted);">#E3A73A</span></span></button>
+          <button type="button" class="nc-swatch" data-copy="var(--nc-text-primary) /* #FFFFFF */"><span class="nc-swatch__chip" style="background: #FFFFFF;"></span><span class="nc-swatch__info"><strong>--nc-text-primary</strong><span style="color: var(--nc-text-muted);">#FFFFFF</span></span></button>
+          <button type="button" class="nc-swatch" data-copy="var(--nc-text-secondary) /* #E6E6E6 */"><span class="nc-swatch__chip" style="background: #E6E6E6;"></span><span class="nc-swatch__info"><strong>--nc-text-secondary</strong><span style="color: var(--nc-text-muted);">#E6E6E6</span></span></button>
+          <button type="button" class="nc-swatch" data-copy="var(--nc-text-muted) /* #B3B3B3 */"><span class="nc-swatch__chip" style="background: #B3B3B3;"></span><span class="nc-swatch__info"><strong>--nc-text-muted</strong><span style="color: var(--nc-text-muted);">#B3B3B3</span></span></button>
+          <button type="button" class="nc-swatch" data-copy="var(--nc-text-legal) /* #929292 */"><span class="nc-swatch__chip" style="background: #929292;"></span><span class="nc-swatch__info"><strong>--nc-text-legal</strong><span style="color: var(--nc-text-muted);">#929292</span></span></button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="nc-footer">
+      <div class="nc-contenedor">
+        <div class="nc-footer__legal" style="border-top: 0; padding-top: 0;">
+          <span>Todos los precios tienen IVA. Cancela cuando quieras.</span>
+          <span>Nuestro Cine MX · Perfil y Tokens</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

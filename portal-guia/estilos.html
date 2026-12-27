@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Estilos | Sistema de Diseño Nuestro Cine MX</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231E1E1E'/><circle cx='16' cy='16' r='8' fill='%23FED530'/><circle cx='16' cy='16' r='3' fill='%231E1E1E'/></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;0,9..40,900;1,9..40,400&family=Inter:wght@400;600&family=Source+Code+Pro:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/nuestrocine-tokens.css" />
+    <link rel="stylesheet" href="assets/css/nuestrocine-ui.css" />
+    <link rel="stylesheet" href="assets/css/docs-portal.css" />
+    <script src="assets/js/nuestrocine-ui.js" defer></script>
+    <script src="assets/js/docs-portal.js" defer></script>
+  </head>
+  <body>
+    <header class="docs-header">
+      <div class="nc-contenedor docs-header__inner">
+        <a href="index.html" class="docs-brand">
+          <img src="assets/img/logo-ncmx-blanco.png" alt="Nuestro Cine MX" class="docs-brand__logo" />
+          <span class="docs-brand__tag">Sistema de Diseño v1.0</span>
+        </a>
+        <nav aria-label="Navegación principal de la guía">
+          <ul class="docs-nav">
+            <li><a href="index.html" class="docs-nav__link">Inicio</a></li>
+            <li><a href="comenzar.html" class="docs-nav__link">Comenzar</a></li>
+            <li><a href="estilos.html" class="docs-nav__link" aria-current="page">Estilos</a></li>
+            <li><a href="componentes.html" class="docs-nav__link">Componentes</a></li>
+            <li><a href="plantillas.html" class="docs-nav__link">Plantillas</a></li>
+          </ul>
+        </nav>
+        <button type="button" class="nc-btn nc-btn--secundario nc-btn--sm" data-nc-open-modal="modal-docs-search">Buscar guía</button>
+      </div>
+    </header>
+
+    <main class="nc-contenedor docs-layout">
+      <aside class="docs-sidebar" aria-label="Secciones de Estilos">
+        <p class="docs-sidebar__title">Estilos</p>
+        <ul class="docs-sidebar__list">
+          <li><a href="#colores" class="docs-sidebar__link is-active">1. Colores y Degradados</a></li>
+          <li><a href="#tipografia" class="docs-sidebar__link">2. Tipografía (DM Sans / Inter)</a></li>
+          <li><a href="#reticula" class="docs-sidebar__link">3. Retícula y Espaciado</a></li>
+          <li><a href="#radios-iconos" class="docs-sidebar__link">4. Radios, Sombras e Iconos</a></li>
+        </ul>
+      </aside>
+
+      <div class="docs-content">
+        <header class="docs-page-head">
+          <span class="nc-badge nc-badge--suscripcion">ESTILOS</span>
+          <h1>Fundamentos visuales y tokens</h1>
+          <p>
+            Haz clic en cualquier muestra de color para copiar su variable CSS y valor hexadecimal exacto de Figma.
+          </p>
+        </header>
+
+        <!-- 1. Colores -->
+        <section id="colores" class="docs-section">
+          <div class="docs-section__head">
+            <h2>1. Colores y Degradados</h2>
+            <span class="docs-section__meta">nuestrocine-tokens.css</span>
+          </div>
+
+          <h3 style="margin: 0 0 12px; font-size: 18px; font-weight: 900;">Superficies Dark Cinema</h3>
+          <div class="docs-swatch-grid" style="margin-bottom: 24px;">
+            <button type="button" class="docs-swatch" data-copy="var(--nc-bg-void) /* #000000 */"><span class="docs-swatch__color" style="background: #000000;"></span><span class="docs-swatch__body"><strong>--nc-bg-void</strong><span style="color: var(--nc-text-muted);">#000000 · Header/Viñeta</span></span></button>
+            <button type="button" class="docs-swatch" data-copy="var(--nc-bg-primary) /* #1E1E1E */"><span class="docs-swatch__color" style="background: #1E1E1E;"></span><span class="docs-swatch__body"><strong>--nc-bg-primary</strong><span style="color: var(--nc-text-muted);">#1E1E1E · Lienzo base</span></span></button>
+            <button type="button" class="docs-swatch" data-copy="var(--nc-bg-surface) /* #242424 */"><span class="docs-swatch__color" style="background: #242424;"></span><span class="docs-swatch__body"><strong>--nc-bg-surface</strong><span style="color: var(--nc-text-muted);">#242424 · Tarjetas</span></span></button>
+            <button type="button" class="docs-swatch" data-copy="var(--nc-bg-input) /* #272727 */"><span class="docs-swatch__color" style="background: #272727;"></span><span class="docs-swatch__body"><strong>--nc-bg-input</strong><span style="color: var(--nc-text-muted);">#272727 · Inputs</span></span></button>
+            <button type="button" class="docs-swatch" data-copy="var(--nc-bg-elevated) /* #2E2E2E */"><span class="docs-swatch__color" style="background: #2E2E2E;"></span><span class="docs-swatch__body"><strong>--nc-bg-elevated</strong><span style="color: var(--nc-text-muted);">#2E2E2E · Footer/Planes</span></span></button>
+            <button type="button" class="docs-swatch" data-copy="var(--nc-bg-muted) /* #3D3D3D */"><span class="docs-swatch__color" style="background: #3D3D3D;"></span><span class="docs-swatch__body"><strong>--nc-bg-muted</strong><span style="color: var(--nc-text-muted);">#3D3D3D · Avatares</span></span></button>
+          </div>
+
+          <h3 style="margin: 0 0 12px; font-size: 18px; font-weight: 900;">Acentos de marca y textos</h3>
+          <div class="docs-swatch-grid" style="margin-bottom: 24px;">
+            <button type="button" class="docs-swatch" data-copy="var(--nc-accent-yellow) /* #FED530 */"><span class="docs-swatch__color" style="background: #FED530;"></span><span class="docs-swatch__body"><strong>--nc-accent-yellow</strong><span style="color: var(--nc-text-muted);">#FED530 · CTA/Activo</span></span></button>
+            <button type="button" class="docs-swatch" data-copy="var(--nc-accent-gold) /* #FFD631 */"><span class="docs-swatch__color" style="background: #FFD631;"></span><span class="docs-swatch__body"><strong>--nc-accent-gold</strong><span style="color: var(--nc-text-muted);">#FFD631 · Estrellas</span></span></button>
+            <button type="button" class="docs-swatch" data-copy="var(--nc-accent-amber) /* #E3A73A */"><span class="docs-swatch__color" style="background: #E3A73A;"></span><span class="docs-swatch__body"><strong>--nc-accent-amber</strong><span style="color: var(--nc-text-muted);">#E3A73A · Badge Renta</span></span></button>
+            <button type="button" class="docs-swatch" data-copy="var(--nc-text-primary) /* #FFFFFF */"><span class="docs-swatch__color" style="background: #FFFFFF;"></span><span class="docs-swatch__body"><strong>--nc-text-primary</strong><span style="color: var(--nc-text-muted);">#FFFFFF · Títulos</span></span></button>
+            <button type="button" class="docs-swatch" data-copy="var(--nc-text-secondary) /* #E6E6E6 */"><span class="docs-swatch__color" style="background: #E6E6E6;"></span><span class="docs-swatch__body"><strong>--nc-text-secondary</strong><span style="color: var(--nc-text-muted);">#E6E6E6 · Cuerpo/Nav</span></span></button>
+            <button type="button" class="docs-swatch" data-copy="var(--nc-text-muted) /* #B3B3B3 */"><span class="docs-swatch__color" style="background: #B3B3B3;"></span><span class="docs-swatch__body"><strong>--nc-text-muted</strong><span style="color: var(--nc-text-muted);">#B3B3B3 · Reseñas</span></span></button>
+          </div>
+
+          <h3 style="margin: 0 0 12px; font-size: 18px; font-weight: 900;">Degradados cinematográficos</h3>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px;">
+            <div style="height: 96px; border-radius: 8px; background: linear-gradient(135deg, #544026 0%, #242424 100%); position: relative; overflow: hidden;">
+              <div style="position: absolute; inset: 0; background: var(--nc-grad-hero); display: flex; align-items: flex-end; padding: 12px;">
+                <code class="docs-inline-code">--nc-grad-hero</code>
+              </div>
+            </div>
+            <div style="height: 96px; border-radius: 8px; background: linear-gradient(135deg, #2b4a42 0%, #1e1e1e 100%); position: relative; overflow: hidden;">
+              <div style="position: absolute; inset: 0; background: var(--nc-grad-card); display: flex; align-items: flex-end; padding: 12px;">
+                <code class="docs-inline-code">--nc-grad-card</code>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. Tipografía -->
+        <section id="tipografia" class="docs-section">
+          <div class="docs-section__head">
+            <h2>2. Tipografía oficial</h2>
+            <span class="docs-section__meta">DM Sans (Principal) · Inter (Metadatos)</span>
+          </div>
+
+          <div class="docs-preview">
+            <p style="margin: 0 0 8px; font-size: clamp(36px, 5vw, 72px); line-height: 1.1; font-weight: 900;">Display Hero · 72px</p>
+            <p style="margin: 0 0 8px; font-size: 48px; line-height: 1.2; font-weight: 900;">FESTIVALES · 48px</p>
+            <p style="margin: 0 0 8px; font-size: 36px; line-height: 1.25; font-weight: 700;">Nominadas al Ariel 2026 · 36px</p>
+            <p style="margin: 0 0 8px; font-size: 32px; line-height: 1.3; font-weight: 700;">Reparto / Mis listas · 32px</p>
+            <p style="margin: 0 0 8px; font-size: 24px; line-height: 1.3; font-weight: 900;">Label Formulario · 24px Black</p>
+            <p style="margin: 0 0 8px; font-size: 16px; line-height: 1.8; color: var(--nc-text-secondary);">Cuerpo / Sinopsis DM Sans Regular 16px / 32px para lectura cómoda sobre fondo oscuro.</p>
+            <p style="margin: 0; font-family: var(--nc-font-meta); font-size: 15px; color: var(--nc-text-muted);">Metadato Inter Regular 15px · 24/12/2026 · Reseña verificada</p>
+          </div>
+
+          <div class="docs-table-wrap">
+            <table class="docs-table">
+              <thead>
+                <tr>
+                  <th>Nivel</th>
+                  <th>Familia</th>
+                  <th>Peso</th>
+                  <th>Tamaño / LH</th>
+                  <th>Uso</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Display Hero</td><td>DM Sans</td><td>Black (900)</td><td>72px / 96px</td><td>Título de película en Hero</td></tr>
+                <tr><td>Sección</td><td>DM Sans</td><td>Black (900)</td><td>48px / 64px</td><td>Portadas de Festivales / Colecciones</td></tr>
+                <tr><td>Carrusel / Plan</td><td>DM Sans</td><td>Bold (700)</td><td>36px / 48px</td><td>Encabezados de filas y planes</td></tr>
+                <tr><td>Tarjeta 16:9</td><td>DM Sans</td><td>Black (900)</td><td>16px / 20px</td><td>Título sobre fotograma</td></tr>
+                <tr><td>Badge Acceso</td><td>DM Sans</td><td>Black (900)</td><td>13px / 130%</td><td>SUSCRIPCIÓN / RENTA</td></tr>
+                <tr><td>Fecha Reseña</td><td>Inter</td><td>Regular (400)</td><td>15px / 140%</td><td>Metadatos de reseñas</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 3. Retícula -->
+        <section id="reticula" class="docs-section">
+          <div class="docs-section__head">
+            <h2>3. Retícula y Espaciado</h2>
+            <span class="docs-section__meta">Canvas 1533px · Max 1323px · 4 cols 16:9</span>
+          </div>
+          <p style="color: var(--nc-text-secondary); margin-top: 0;">
+            Contenedor centrado con <code class="docs-inline-code">max-width: 1323px</code>, rejilla de 4 columnas
+            (<code class="docs-inline-code">.nc-grid-cards</code>, <code class="docs-inline-code">gap: 16px</code>) en escritorio,
+            2 columnas en tablet (<code class="docs-inline-code">≤ 1024px</code>) y 1 columna en móvil (<code class="docs-inline-code">≤ 576px</code>).
+          </p>
+          <div class="nc-grid-cards">
+            <div class="docs-grid-cell">Col 1 · 319×179</div>
+            <div class="docs-grid-cell">Col 2 · 319×179</div>
+            <div class="docs-grid-cell">Col 3 · 319×179</div>
+            <div class="docs-grid-cell">Col 4 · 319×179</div>
+          </div>
+        </section>
+
+        <!-- 4. Radios, Sombras e Iconos -->
+        <section id="radios-iconos" class="docs-section">
+          <div class="docs-section__head">
+            <h2>4. Radios, Sombras e Iconografía</h2>
+            <span class="docs-section__meta">3px · 5px · 8px · 12px · 21px</span>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 16px;">
+            <div style="padding: 16px 20px; background: var(--nc-bg-primary); border: 1px solid var(--nc-border-subtle); border-radius: 3px;"><code>3px</code> · Tag</div>
+            <div style="padding: 16px 20px; background: var(--nc-bg-primary); border: 1px solid var(--nc-border-subtle); border-radius: 5px;"><code>5px</code> · Suscripción</div>
+            <div style="padding: 16px 20px; background: var(--nc-bg-primary); border: 1px solid var(--nc-border-subtle); border-radius: 8px; box-shadow: var(--nc-shadow-sm);"><code>8px</code> · Botón / Card</div>
+            <div style="padding: 16px 20px; background: var(--nc-bg-primary); border: 1px solid var(--nc-border-subtle); border-radius: 12px; box-shadow: var(--nc-shadow-lg);"><code>12px</code> · Panel / Modal</div>
+            <div style="padding: 16px 20px; background: var(--nc-bg-primary); border: 1px solid var(--nc-border-subtle); border-radius: 21px;"><code>21px</code> · Renta / Pill</div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <div id="modal-docs-search" class="nc-modal" role="dialog" aria-modal="true" aria-labelledby="titulo-docs-search" hidden>
+      <div class="nc-modal__dialog">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+          <h2 id="titulo-docs-search" style="margin: 0; font-size: 22px; font-weight: 900;">Buscar en la guía Nuestro Cine MX</h2>
+          <button type="button" class="nc-btn nc-btn--secundario nc-btn--sm" data-nc-close-modal>Cerrar (Esc)</button>
+        </div>
+        <label for="input-docs-search" class="nc-sr-only">Buscar sección, token o componente</label>
+        <input id="input-docs-search" type="search" class="nc-input" placeholder="Ej. colores, botones, tarjetas, tipografía, plantillas..." />
+        <div id="list-docs-search" style="margin-top: 10px;"></div>
+      </div>
+    </div>
+
+    <footer class="docs-footer">
+      <div class="nc-contenedor docs-footer__inner">
+        <img src="assets/img/logo-ncmx-blanco.png" alt="Nuestro Cine MX" class="docs-brand__logo" />
+        <span style="color: var(--nc-text-legal); font-size: 14px;">Nuestro Cine MX · Estilos</span>
+      </div>
+    </footer>
+  </body>
+</html>

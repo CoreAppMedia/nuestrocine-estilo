@@ -1,0 +1,416 @@
+/* ==========================================================================
+   Portal Guía Nuestro Cine MX — Capa de Documentación (estilo snd.gob.mx)
+   Header fijo, Sidebar sticky, bloques de código copiables y tablas técnicas
+   ========================================================================== */
+
+/* Header del portal */
+.docs-header {
+  height: var(--nc-header-height);
+  background-color: var(--nc-bg-void);
+  border-bottom: 1px solid var(--nc-border-subtle);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+}
+
+.docs-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.docs-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--nc-text-primary);
+}
+
+.docs-brand__logo {
+  height: 28px;
+  width: auto;
+  display: block;
+}
+
+.docs-brand__tag {
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: var(--nc-radius-xs);
+  background-color: var(--nc-bg-elevated);
+  color: var(--nc-accent-yellow);
+  border: 1px solid var(--nc-border-subtle);
+}
+
+.docs-nav {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.docs-nav__link {
+  color: var(--nc-text-secondary);
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  position: relative;
+  padding: 6px 0 10px;
+}
+
+.docs-nav__link:hover,
+.docs-nav__link[aria-current="page"] {
+  color: var(--nc-text-primary);
+  font-weight: 700;
+}
+
+.docs-nav__link[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 4px;
+  background-color: var(--nc-accent-yellow);
+}
+
+/* Layout con Sidebar (Comenzar, Estilos, Componentes, Plantillas) */
+.docs-layout {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 40px;
+  padding: 40px 0 64px;
+  align-items: start;
+}
+
+.docs-sidebar {
+  position: sticky;
+  top: calc(var(--nc-header-height) + 24px);
+  background-color: var(--nc-bg-surface);
+  border: 1px solid var(--nc-border-subtle);
+  border-radius: var(--nc-radius-lg);
+  padding: 20px;
+}
+
+.docs-sidebar__title {
+  margin: 0 0 12px;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--nc-accent-yellow);
+}
+
+.docs-sidebar__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.docs-sidebar__link {
+  display: block;
+  padding: 8px 12px;
+  border-radius: var(--nc-radius-sm);
+  color: var(--nc-text-secondary);
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  border-left: 3px solid transparent;
+  transition: background-color var(--nc-transition), color var(--nc-transition), border-color var(--nc-transition);
+}
+
+.docs-sidebar__link:hover,
+.docs-sidebar__link.is-active {
+  background-color: var(--nc-bg-elevated);
+  color: var(--nc-text-primary);
+  border-left-color: var(--nc-accent-yellow);
+  font-weight: 700;
+}
+
+/* Contenido principal de documentación */
+.docs-content {
+  min-width: 0;
+}
+
+.docs-page-head {
+  padding-bottom: 24px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--nc-border-subtle);
+}
+
+.docs-page-head h1 {
+  margin: 8px 0 10px;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 900;
+  line-height: 1.15;
+}
+
+.docs-page-head p {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--nc-text-secondary);
+  max-width: 780px;
+}
+
+.docs-section {
+  scroll-margin-top: calc(var(--nc-header-height) + 24px);
+  background-color: var(--nc-bg-surface);
+  border: 1px solid var(--nc-border-subtle);
+  border-radius: var(--nc-radius-lg);
+  padding: 28px;
+  margin-bottom: 28px;
+}
+
+.docs-section__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--nc-border-subtle);
+}
+
+.docs-section__head h2 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 900;
+}
+
+.docs-section__meta {
+  font-family: var(--nc-font-mono);
+  font-size: 13px;
+  color: var(--nc-text-muted);
+}
+
+/* Caja de vista previa de componente */
+.docs-preview {
+  background-color: var(--nc-bg-primary);
+  border: 1px solid var(--nc-border-subtle);
+  border-radius: var(--nc-radius-md);
+  padding: 24px;
+  margin-bottom: 16px;
+}
+
+/* Bloques de código copiables */
+.docs-code {
+  background-color: #141414;
+  border: 1px solid var(--nc-border-subtle);
+  border-radius: var(--nc-radius-md);
+  overflow: hidden;
+}
+
+.docs-code__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 14px;
+  background-color: var(--nc-bg-elevated);
+  border-bottom: 1px solid var(--nc-border-subtle);
+  font-family: var(--nc-font-mono);
+  font-size: 12px;
+  color: var(--nc-text-muted);
+}
+
+.docs-code pre {
+  margin: 0;
+  padding: 16px;
+  overflow-x: auto;
+  font-family: var(--nc-font-mono);
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--nc-text-secondary);
+}
+
+.docs-inline-code {
+  font-family: var(--nc-font-mono);
+  font-size: 0.9em;
+  background-color: var(--nc-bg-elevated);
+  color: var(--nc-accent-yellow);
+  padding: 2px 6px;
+  border-radius: var(--nc-radius-xs);
+}
+
+/* Swatches de color */
+.docs-swatch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 12px;
+}
+
+.docs-swatch {
+  background-color: var(--nc-bg-primary);
+  border: 1px solid var(--nc-border-subtle);
+  border-radius: var(--nc-radius-md);
+  overflow: hidden;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+  color: var(--nc-text-primary);
+  transition: transform var(--nc-transition), border-color var(--nc-transition);
+}
+
+.docs-swatch:hover {
+  transform: translateY(-2px);
+  border-color: var(--nc-accent-yellow);
+}
+
+.docs-swatch__color {
+  display: block;
+  height: 64px;
+  width: 100%;
+}
+
+.docs-swatch__body {
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-family: var(--nc-font-mono);
+  font-size: 12px;
+}
+
+/* Tablas técnicas */
+.docs-table-wrap {
+  overflow-x: auto;
+}
+
+.docs-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.docs-table th,
+.docs-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--nc-border-subtle);
+  text-align: left;
+}
+
+.docs-table thead th {
+  background-color: var(--nc-bg-elevated);
+  color: var(--nc-text-primary);
+  font-weight: 700;
+}
+
+/* Reglas Do / Don't */
+.docs-rules-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.docs-rule {
+  background-color: var(--nc-bg-primary);
+  border-radius: var(--nc-radius-md);
+  padding: 18px 20px;
+  border: 1px solid var(--nc-border-subtle);
+}
+
+.docs-rule--do {
+  border-top: 4px solid #35C759;
+}
+
+.docs-rule--dont {
+  border-top: 4px solid #E5484D;
+}
+
+/* Hero portada del portal */
+.docs-hero {
+  background:
+    radial-gradient(circle at 78% 22%, rgba(254, 213, 48, 0.2) 0%, rgba(0, 0, 0, 0) 46%),
+    linear-gradient(135deg, #0a0a0a 0%, #1e1e1e 60%, #141414 100%);
+  border-bottom: 1px solid var(--nc-border-subtle);
+  padding: 64px 0;
+}
+
+.docs-pillars {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.docs-pillar-card {
+  background-color: var(--nc-bg-surface);
+  border: 1px solid var(--nc-border-subtle);
+  border-radius: var(--nc-radius-lg);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  transition: transform var(--nc-transition), border-color var(--nc-transition);
+}
+
+.docs-pillar-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--nc-accent-yellow);
+}
+
+/* Celdas de retícula */
+.docs-grid-cell {
+  background-color: rgba(254, 213, 48, 0.14);
+  border: 1px dashed var(--nc-accent-yellow);
+  color: var(--nc-accent-yellow);
+  padding: 12px 8px;
+  border-radius: var(--nc-radius-sm);
+  text-align: center;
+  font-family: var(--nc-font-mono);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* Footer del portal */
+.docs-footer {
+  background-color: var(--nc-bg-elevated);
+  border-top: 1px solid var(--nc-border-subtle);
+  padding: 40px 0 28px;
+}
+
+.docs-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+@media (max-width: 1024px) {
+  .docs-layout {
+    grid-template-columns: 1fr;
+  }
+  .docs-sidebar {
+    position: static;
+  }
+  .docs-pillars {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .docs-nav {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 720px) {
+  .docs-nav {
+    display: none;
+  }
+  .docs-pillars,
+  .docs-rules-grid {
+    grid-template-columns: 1fr;
+  }
+}

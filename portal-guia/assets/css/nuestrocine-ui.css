@@ -1,0 +1,359 @@
+/* ==========================================================================
+   Nuestro Cine MX — Librería UI Reutilizable (.nc-*)
+   Requiere: nuestrocine-tokens.css
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  height: auto;
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--nc-bg-primary);
+  color: var(--nc-text-primary);
+  font-family: var(--nc-font-sans);
+  font-feature-settings: "lnum" 1, "pnum" 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+.nc-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.nc-contenedor {
+  width: min(100% - 48px, var(--nc-container-max));
+  margin-inline: auto;
+}
+
+/* Botones */
+.nc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 22px;
+  border-radius: var(--nc-radius-md);
+  font-family: var(--nc-font-sans);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  text-decoration: none;
+  cursor: pointer;
+  border: 0;
+  transition: transform var(--nc-transition), filter var(--nc-transition), background-color var(--nc-transition), border-color var(--nc-transition);
+}
+
+.nc-btn--primario {
+  background-color: var(--nc-accent-yellow);
+  color: var(--nc-bg-primary);
+  font-weight: 700;
+}
+
+.nc-btn--primario:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.nc-btn--secundario {
+  background-color: var(--nc-bg-elevated);
+  color: var(--nc-text-primary);
+  border: 1px solid var(--nc-border-subtle);
+}
+
+.nc-btn--secundario:hover {
+  background-color: var(--nc-bg-muted);
+}
+
+.nc-btn--fantasma {
+  background-color: transparent;
+  color: var(--nc-text-secondary);
+  border: 1px solid var(--nc-border-subtle);
+}
+
+.nc-btn--fantasma:hover {
+  color: var(--nc-accent-yellow);
+  border-color: var(--nc-accent-yellow);
+}
+
+.nc-btn--icono {
+  width: 51px;
+  height: 51px;
+  min-height: 51px;
+  padding: 0;
+  background-color: var(--nc-accent-yellow);
+  color: var(--nc-bg-primary);
+  border-radius: var(--nc-radius-md);
+  font-weight: 900;
+}
+
+.nc-btn--sm {
+  min-height: 34px;
+  padding: 0 14px;
+  font-size: 14px;
+}
+
+.nc-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.nc-btn:focus-visible,
+.nc-input:focus-visible,
+.nc-tab:focus-visible,
+.nc-filter-pill:focus-visible,
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--nc-accent-yellow);
+  outline-offset: 2px;
+}
+
+/* Badges y etiquetas */
+.nc-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 900;
+  line-height: 1.3;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--nc-bg-primary);
+}
+
+.nc-badge--suscripcion {
+  background-color: var(--nc-accent-yellow);
+  border-radius: var(--nc-radius-sm);
+  padding: 4px 10px;
+}
+
+.nc-badge--renta {
+  background-color: var(--nc-accent-amber);
+  border-radius: var(--nc-radius-pill);
+  padding: 4px 12px;
+}
+
+.nc-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 84px;
+  height: 24px;
+  padding: 0 12px;
+  background-color: var(--nc-tag-bg);
+  color: var(--nc-text-primary);
+  border-radius: var(--nc-radius-xs);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Inputs */
+.nc-label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 18px;
+  font-weight: 900;
+  color: var(--nc-text-primary);
+}
+
+.nc-input,
+.nc-textarea {
+  width: 100%;
+  padding: 10px 14px;
+  background-color: var(--nc-bg-input);
+  color: var(--nc-text-primary);
+  border: 1px solid var(--nc-border-subtle);
+  border-radius: var(--nc-radius-sm);
+  font-family: var(--nc-font-sans);
+  font-size: 16px;
+}
+
+.nc-input {
+  height: 42px;
+}
+
+.nc-input::placeholder,
+.nc-textarea::placeholder {
+  color: var(--nc-text-subtle);
+}
+
+/* Filter pills */
+.nc-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.nc-filter-pill {
+  padding: 8px 16px;
+  border-radius: var(--nc-radius-pill);
+  border: 1px solid var(--nc-border-subtle);
+  background-color: var(--nc-bg-surface);
+  color: var(--nc-text-secondary);
+  font-family: var(--nc-font-sans);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nc-filter-pill[aria-pressed="true"] {
+  background-color: var(--nc-accent-yellow);
+  border-color: var(--nc-accent-yellow);
+  color: var(--nc-bg-primary);
+}
+
+/* Tarjeta 16:9 */
+.nc-grid-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.nc-card {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--nc-radius-md);
+  overflow: hidden;
+  background-color: var(--nc-bg-surface);
+  box-shadow: var(--nc-shadow-sm);
+}
+
+.nc-card__scrim {
+  position: absolute;
+  inset: 0;
+  background: var(--nc-grad-card);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 12px 14px;
+}
+
+.nc-card__title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 900;
+  line-height: 20px;
+  color: var(--nc-text-primary);
+}
+
+/* Tabs (sub menu) */
+.nc-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  border-bottom: 1px solid var(--nc-border-subtle);
+}
+
+.nc-tab {
+  background: transparent;
+  border: 0;
+  color: var(--nc-text-secondary);
+  font-family: var(--nc-font-sans);
+  font-size: 16px;
+  font-weight: 500;
+  padding: 10px 4px 12px;
+  position: relative;
+  cursor: pointer;
+}
+
+.nc-tab[aria-selected="true"] {
+  color: var(--nc-text-primary);
+  font-weight: 700;
+}
+
+.nc-tab[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 4px;
+  background-color: var(--nc-accent-yellow);
+}
+
+/* Estrellas */
+.nc-stars {
+  display: inline-flex;
+  gap: 4px;
+  color: var(--nc-accent-gold);
+}
+
+/* Modal & Toast */
+.nc-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: rgba(0, 0, 0, 0.82);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.nc-modal[hidden] {
+  display: none;
+}
+
+.nc-modal__dialog {
+  width: min(100%, 660px);
+  background-color: var(--nc-bg-surface);
+  border: 1px solid var(--nc-border-subtle);
+  border-radius: var(--nc-radius-lg);
+  padding: 28px;
+  box-shadow: var(--nc-shadow-lg);
+}
+
+.nc-toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 95;
+  background-color: var(--nc-bg-elevated);
+  color: var(--nc-text-primary);
+  border: 1px solid var(--nc-border-subtle);
+  border-left: 4px solid var(--nc-accent-yellow);
+  border-radius: var(--nc-radius-md);
+  padding: 14px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: var(--nc-shadow-lg);
+  max-width: min(90vw, 420px);
+}
+
+@media (max-width: 1024px) {
+  .nc-grid-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 576px) {
+  .nc-contenedor {
+    width: min(100% - 32px, var(--nc-container-max));
+  }
+  .nc-grid-cards {
+    grid-template-columns: 1fr;
+  }
+}

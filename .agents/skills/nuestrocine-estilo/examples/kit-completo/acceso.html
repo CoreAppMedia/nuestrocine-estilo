@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Iniciar sesión | Nuestro Cine MX</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231E1E1E'/><circle cx='16' cy='16' r='8' fill='%23FED530'/><circle cx='16' cy='16' r='3' fill='%231E1E1E'/></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;0,9..40,900;1,9..40,400&family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/maestro.css" />
+    <script src="assets/js/maestro.js" defer></script>
+  </head>
+  <body>
+    <header class="nc-header">
+      <div class="nc-contenedor nc-header__inner">
+        <a href="index.html" class="nc-btn nc-btn--fantasma" style="min-height: 38px; padding: 0 16px;">← Volver al inicio</a>
+        <a href="index.html" class="nc-logo">
+          <span>NUESTRO CINE</span>
+          <span class="nc-logo__eye" aria-hidden="true">◉</span>
+          <span>MX</span>
+        </a>
+        <a href="perfil.html" class="nc-nav__link">Perfil y Tokens</a>
+      </div>
+    </header>
+
+    <main class="nc-contenedor">
+      <section class="nc-auth-shell" aria-labelledby="titulo-auth">
+        <div style="text-align: center; margin-bottom: 28px;">
+          <p class="nc-logo" style="font-size: 28px; margin: 0 0 12px;">
+            <span>NUESTRO CINE</span>
+            <span class="nc-logo__eye">◉</span>
+            <span>MX</span>
+          </p>
+          <h1 id="titulo-auth" style="margin: 0 0 16px; font-size: 28px; font-weight: 900;">Iniciar sesión</h1>
+          <div style="display: inline-flex; gap: 8px;">
+            <button type="button" id="btn-modo-login" class="nc-filter-pill" aria-pressed="true">Iniciar sesión</button>
+            <button type="button" id="btn-modo-registro" class="nc-filter-pill" aria-pressed="false">Registro</button>
+          </div>
+        </div>
+
+        <form id="form-nc-auth" novalidate>
+          <div id="campo-nombre-registro" class="nc-field" hidden>
+            <label for="auth-nombre" class="nc-label">Nombre completo</label>
+            <input id="auth-nombre" type="text" class="nc-input" placeholder="Tu nombre y apellido" autocomplete="name" />
+          </div>
+
+          <div class="nc-field">
+            <label for="auth-correo" class="nc-label">Correo</label>
+            <input id="auth-correo" type="email" class="nc-input" placeholder="correo@ejemplo.com" autocomplete="email" required />
+          </div>
+
+          <div class="nc-field">
+            <label for="auth-password" class="nc-label">Contraseña</label>
+            <input id="auth-password" type="password" class="nc-input" placeholder="••••••••" autocomplete="current-password" required />
+          </div>
+
+          <p style="text-align: center; margin: 0 0 20px;">
+            <a href="#recuperar" onclick="window.NC_DEMO.mostrarToast('Enlace de recuperación enviado.'); return false;" style="color: var(--nc-text-primary); font-weight: 500; text-decoration: none;">
+              ¿Olvidaste tu contraseña?
+            </a>
+          </p>
+
+          <button type="submit" id="btn-submit-nc-auth" class="nc-btn nc-btn--primario nc-btn--full" style="margin-bottom: 24px;">
+            Entrar
+          </button>
+
+          <p style="text-align: center; margin: 0 0 14px; color: var(--nc-text-secondary);">
+            ¿Aún no estás registrado?
+          </p>
+          <button type="button" class="nc-btn nc-btn--secundario nc-btn--full" onclick="document.getElementById('btn-modo-registro').click()">
+            Crear cuenta gratuita
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="nc-footer">
+      <div class="nc-contenedor">
+        <div class="nc-footer__legal" style="border-top: 0; padding-top: 0;">
+          <span>Acceso seguro · Nuestro Cine MX</span>
+          <span>Paleta Figma: #1E1E1E · #272727 · #FED530</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
