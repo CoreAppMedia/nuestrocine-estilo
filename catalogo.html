@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Catálogo | Nuestro Cine MX</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231E1E1E'/><circle cx='16' cy='16' r='8' fill='%23FED530'/><circle cx='16' cy='16' r='3' fill='%231E1E1E'/></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;0,9..40,900;1,9..40,400&family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/maestro.css" />
+    <script src="assets/js/maestro.js" defer></script>
+  </head>
+  <body>
+    <header class="nc-header">
+      <div class="nc-contenedor nc-header__inner">
+        <a href="index.html" aria-label="Nuestro Cine MX Inicio">
+          <img src="assets/img/logo-ncmx-blanco.webp" alt="Nuestro Cine MX" style="height: 28px; width: auto; display: block;" />
+        </a>
+
+        <nav aria-label="Navegación principal">
+          <ul class="nc-nav">
+            <li><a href="index.html" class="nc-nav__link">Inicio</a></li>
+            <li><a href="catalogo.html" class="nc-nav__link" aria-current="page">Catálogo</a></li>
+            <li><a href="festivales.html" class="nc-nav__link">Festivales y Colecciones</a></li>
+            <li><a href="reproduccion.html" class="nc-nav__link">Reproducción</a></li>
+            <li><a href="perfil.html" class="nc-nav__link">Perfil y Planes</a></li>
+          </ul>
+        </nav>
+
+        <div class="nc-header__actions">
+          <button type="button" id="btn-abrir-canjear" class="nc-btn nc-btn--fantasma" style="min-height: 36px; padding: 0 14px; font-size: 14px;">
+            Canjear código
+          </button>
+          <button type="button" id="btn-abrir-busqueda" class="nc-icon-btn" aria-label="Buscar títulos, directores o actores">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-3.5-3.5" />
+            </svg>
+          </button>
+          <a href="perfil.html" class="nc-profile-pill">
+            <span class="nc-avatar" aria-hidden="true">OV</span>
+            <span>Usuario</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="nc-contenedor nc-section">
+      <header style="margin-bottom: 24px;">
+        <span class="nc-badge nc-badge--gratis" style="margin-bottom: 10px;">TAXONOMÍA NORMALIZADA · SIN DUPLICADOS</span>
+        <h1 style="margin: 0 0 8px; font-size: clamp(32px, 4vw, 48px); font-weight: 900;">Catálogo de Nuestro Cine MX</h1>
+        <p id="cat-contador" style="margin: 0; color: var(--nc-text-muted); font-size: 15px;">Mostrando 8 de 8 títulos</p>
+      </header>
+
+      <!-- Barra de filtros avanzada -->
+      <section class="nc-catalog-toolbar" aria-label="Filtros del catálogo">
+        <div>
+          <label for="cat-genero" style="display: block; font-size: 13px; font-weight: 700; color: var(--nc-text-muted); margin-bottom: 6px;">Género (curado)</label>
+          <select id="cat-genero" class="nc-select">
+            <option value="todos">Todos los géneros</option>
+            <option value="Drama">Drama</option>
+            <option value="Documental">Documental</option>
+            <option value="Romance">Romance</option>
+            <option value="Animación">Animación</option>
+            <option value="Comedia">Comedia</option>
+            <option value="Terror">Terror</option>
+            <option value="Experimental">Experimental</option>
+            <option value="Infantil">Infantil</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="cat-acceso" style="display: block; font-size: 13px; font-weight: 700; color: var(--nc-text-muted); margin-bottom: 6px;">Tipo de acceso</label>
+          <select id="cat-acceso" class="nc-select">
+            <option value="todos">Todos</option>
+            <option value="gratis">Gratis</option>
+            <option value="suscripcion">Suscripción ($80 MN/mes)</option>
+            <option value="renta">Renta ($45 MX / 48 h)</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="cat-formato" style="display: block; font-size: 13px; font-weight: 700; color: var(--nc-text-muted); margin-bottom: 6px;">Formato</label>
+          <select id="cat-formato" class="nc-select">
+            <option value="todos">Todos los formatos</option>
+            <option value="largometraje">Largometraje</option>
+            <option value="cortometraje">Cortometraje</option>
+            <option value="serie">Serie</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="cat-orden" style="display: block; font-size: 13px; font-weight: 700; color: var(--nc-text-muted); margin-bottom: 6px;">Ordenar por</label>
+          <select id="cat-orden" class="nc-select">
+            <option value="recientes">Más recientes</option>
+            <option value="antiguos">Más antiguos</option>
+            <option value="az">Título A–Z</option>
+            <option value="za">Título Z–A</option>
+          </select>
+        </div>
+
+        <div style="display: flex; align-items: center; height: 42px;">
+          <label style="display: inline-flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 700; font-size: 14px;">
+            <input id="cat-lsm" type="checkbox" style="width: 18px; height: 18px; accent-color: var(--nc-accent-yellow);" />
+            <span>Solo con LSM (Señas)</span>
+          </label>
+        </div>
+      </section>
+
+      <!-- Chips de filtros activos + Borrar todos -->
+      <div id="cat-chips" class="nc-active-chips" aria-live="polite"></div>
+
+      <!-- Rejilla 16:9 -->
+      <div id="catalogo-grid" class="nc-grid-cards">
+        <article class="nc-card" data-titulo="El último romántico" data-genero="Romance" data-acceso="suscripcion" data-formato="largometraje" data-anio="2026" data-lsm="false">
+          <div class="nc-card__poster" style="background: linear-gradient(135deg, #2d3448 0%, #14161d 100%);"></div>
+          <a href="reproduccion.html" class="nc-card__link">
+            <div class="nc-card__top">
+              <span class="nc-badge nc-badge--suscripcion">SUSCRIPCIÓN</span>
+              <span class="nc-card__year">2026 · 1h 51m</span>
+            </div>
+            <div>
+              <h2 class="nc-card__title">El último romántico</h2>
+              <p class="nc-card__meta">Natalia García Agraz · Romance</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="nc-card" data-titulo="Días borrosos" data-genero="Drama" data-acceso="renta" data-formato="largometraje" data-anio="2022" data-lsm="false">
+          <div class="nc-card__poster" style="background: linear-gradient(135deg, #4b2d22 0%, #1a1514 100%);"></div>
+          <a href="reproduccion.html" class="nc-card__link">
+            <div class="nc-card__top">
+              <span class="nc-badge nc-badge--renta">RENTA $45</span>
+              <span class="nc-card__year">2022 · 1h 33m</span>
+            </div>
+            <div>
+              <h2 class="nc-card__title">Días borrosos</h2>
+              <p class="nc-card__meta">Marie Benito · Drama</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="nc-card" data-titulo="Cerulia" data-genero="Animación" data-acceso="gratis" data-formato="cortometraje" data-anio="2017" data-lsm="true">
+          <div class="nc-card__poster" style="background: linear-gradient(135deg, #1f3d36 0%, #131a18 100%);"></div>
+          <a href="reproduccion.html" class="nc-card__link">
+            <div class="nc-card__top">
+              <span style="display: flex; gap: 6px;">
+                <span class="nc-badge nc-badge--gratis">GRATIS</span>
+                <span class="nc-badge nc-badge--lsm">LSM</span>
+              </span>
+              <span class="nc-card__year">2017 · 13m</span>
+            </div>
+            <div>
+              <h2 class="nc-card__title">Cerulia</h2>
+              <p class="nc-card__meta">Sofía Carrillo · Animación · LSM</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="nc-card" data-titulo="Los aeronautas" data-genero="Infantil" data-acceso="gratis" data-formato="cortometraje" data-anio="2016" data-lsm="true">
+          <div class="nc-card__poster" style="background: linear-gradient(135deg, #3c3422 0%, #181715 100%);"></div>
+          <a href="reproduccion.html" class="nc-card__link">
+            <div class="nc-card__top">
+              <span style="display: flex; gap: 6px;">
+                <span class="nc-badge nc-badge--gratis">GRATIS</span>
+                <span class="nc-badge nc-badge--lsm">LSM</span>
+              </span>
+              <span class="nc-card__year">2016 · 11m</span>
+            </div>
+            <div>
+              <h2 class="nc-card__title">Los aeronautas</h2>
+              <p class="nc-card__meta">León Fernández · Infantil · LSM</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="nc-card" data-titulo="El lugar más pequeño" data-genero="Documental" data-acceso="renta" data-formato="largometraje" data-anio="2011" data-lsm="false">
+          <div class="nc-card__poster" style="background: linear-gradient(135deg, #27383a 0%, #161a1d 100%);"></div>
+          <a href="reproduccion.html" class="nc-card__link">
+            <div class="nc-card__top">
+              <span class="nc-badge nc-badge--renta">RENTA $45</span>
+              <span class="nc-card__year">2011 · 1h 44m</span>
+            </div>
+            <div>
+              <h2 class="nc-card__title">El lugar más pequeño</h2>
+              <p class="nc-card__meta">Tatiana Huezo · Documental</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="nc-card" data-titulo="Ciudad de ciegos" data-genero="Drama" data-acceso="suscripcion" data-formato="largometraje" data-anio="1991" data-lsm="false">
+          <div class="nc-card__poster" style="background: linear-gradient(135deg, #4a3520 0%, #1c1a17 100%);"></div>
+          <a href="reproduccion.html" class="nc-card__link">
+            <div class="nc-card__top">
+              <span class="nc-badge nc-badge--suscripcion">SUSCRIPCIÓN</span>
+              <span class="nc-card__year">1991 · 1h 42m</span>
+            </div>
+            <div>
+              <h2 class="nc-card__title">Ciudad de ciegos</h2>
+              <p class="nc-card__meta">Alberto Cortés · Drama</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="nc-card" data-titulo="Suertes, humores y pequeñas historias" data-genero="Comedia" data-acceso="gratis" data-formato="serie" data-anio="2024" data-lsm="false">
+          <div class="nc-card__poster" style="background: linear-gradient(135deg, #422638 0%, #191519 100%);"></div>
+          <a href="reproduccion.html" class="nc-card__link">
+            <div class="nc-card__top">
+              <span class="nc-badge nc-badge--gratis">GRATIS</span>
+              <span class="nc-card__year">2024 · Serie</span>
+            </div>
+            <div>
+              <h2 class="nc-card__title">Suertes y pequeñas historias</h2>
+              <p class="nc-card__meta">Serie · Comedia</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="nc-card" data-titulo="Tóxico" data-genero="Drama" data-acceso="suscripcion" data-formato="largometraje" data-anio="2025" data-lsm="false">
+          <div class="nc-card__poster" style="background: linear-gradient(135deg, #3a2b42 0%, #151418 100%);"></div>
+          <a href="reproduccion.html" class="nc-card__link">
+            <div class="nc-card__top">
+              <span class="nc-badge nc-badge--suscripcion">SUSCRIPCIÓN</span>
+              <span class="nc-card__year">2025 · 1h 39m</span>
+            </div>
+            <div>
+              <h2 class="nc-card__title">Tóxico</h2>
+              <p class="nc-card__meta">Saulė Bliuvaitė · Drama</p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </main>
+
+    <!-- Modal Búsqueda Agrupada -->
+    <div id="modal-busqueda" class="nc-modal" role="dialog" aria-modal="true" aria-labelledby="titulo-busqueda-modal" hidden>
+      <div class="nc-modal__dialog">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+          <h2 id="titulo-busqueda-modal" style="margin: 0; font-size: 22px; font-weight: 900;">Buscar en Nuestro Cine MX</h2>
+          <button type="button" id="btn-cerrar-busqueda" class="nc-btn nc-btn--secundario" style="min-height: 36px; padding: 0 14px;">Cerrar (Esc)</button>
+        </div>
+        <label for="input-busqueda-global" class="nc-sr-only">Buscar título, director o actor</label>
+        <input id="input-busqueda-global" type="search" class="nc-input" placeholder="Ej. Días borrosos, Marie Benito, Raúl Briones, Cerulia..." />
+        <div id="lista-busqueda-global" style="margin-top: 12px;"></div>
+      </div>
+    </div>
+
+    <!-- Modal Canjear Código Promocional -->
+    <div id="modal-canjear" class="nc-modal" role="dialog" aria-modal="true" aria-labelledby="titulo-canjear" hidden>
+      <div class="nc-modal__dialog" style="max-width: 480px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+          <h2 id="titulo-canjear" style="margin: 0; font-size: 22px; font-weight: 900;">Canjear código promocional</h2>
+          <button type="button" id="btn-cerrar-canjear" class="nc-btn nc-btn--secundario" style="min-height: 34px; padding: 0 12px;">Cerrar</button>
+        </div>
+        <p style="margin: 0 0 16px; color: var(--nc-text-secondary); font-size: 15px;">
+          Ingresa tu código de suscripción o renta otorgado por festivales o campañas de IMCINE.
+        </p>
+        <form id="form-canjear">
+          <label for="input-codigo-promo" class="nc-label" style="font-size: 16px;">Código</label>
+          <input id="input-codigo-promo" type="text" class="nc-input" placeholder="Ej. CINE2026" style="margin-bottom: 16px; text-transform: uppercase;" />
+          <button type="submit" class="nc-btn nc-btn--primario nc-btn--full">Aplicar código</button>
+        </form>
+      </div>
+    </div>
+
+    <footer class="nc-footer">
+      <div class="nc-contenedor">
+        <div class="nc-footer__grid">
+          <div>
+            <img src="assets/img/logo-ncmx-blanco.webp" alt="Nuestro Cine MX" style="height: 26px; margin-bottom: 12px; display: block;" />
+            <p style="margin: 0; color: var(--nc-text-secondary); font-size: 14px; line-height: 1.6;">
+              Contacto oficial: <a href="mailto:contacto.nuestrocine@imcine.gob.mx" style="color: var(--nc-accent-yellow); text-decoration: none;">contacto.nuestrocine@imcine.gob.mx</a>
+            </p>
+            <div class="nc-footer__inst">
+              <span class="nc-inst-badge">Secretaría de Cultura</span>
+              <span class="nc-inst-badge">IMCINE</span>
+            </div>
+          </div>
+          <div>
+            <h3 style="margin: 0 0 12px; font-size: 16px; font-weight: 900;">Navegación y Legal</h3>
+            <ul class="nc-footer__links">
+              <li><a href="bienvenida.html">Bienvenida</a></li>
+              <li><a href="perfil.html">Planes ($80 / $200 / $400 MN)</a></li>
+              <li><a href="portal-guia/index.html">Portal Guía de Diseño</a></li>
+              <li><a href="https://www.nuestrocine.mx/legal" target="_blank" rel="noopener noreferrer">Aviso Legal y Derechos ARCO</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="margin: 0 0 12px; font-size: 16px; font-weight: 900;">Disponible en apps</h3>
+            <p style="margin: 0; color: var(--nc-text-muted); font-size: 13px;">Disfruta en móvil o Smart TV:</p>
+            <div class="nc-apps-row">
+              <span class="nc-app-badge">Android</span>
+              <span class="nc-app-badge">iOS</span>
+              <span class="nc-app-badge">Android TV</span>
+            </div>
+          </div>
+        </div>
+        <div class="nc-footer__legal">
+          <span>Todos nuestros precios incluyen IVA. Cancela cuando quieras.</span>
+          <span>© 2026 Nuestro Cine MX · IMCINE</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

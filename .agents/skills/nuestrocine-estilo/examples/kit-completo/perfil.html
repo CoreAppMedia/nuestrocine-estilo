@@ -17,17 +17,16 @@
   <body>
     <header class="nc-header">
       <div class="nc-contenedor nc-header__inner">
-        <a href="index.html" class="nc-logo">
-          <span>NUESTRO CINE</span>
-          <span class="nc-logo__eye" aria-hidden="true">◉</span>
-          <span>MX</span>
+        <a href="index.html" aria-label="Nuestro Cine MX Inicio">
+          <img src="assets/img/logo-ncmx-blanco.webp" alt="Nuestro Cine MX" style="height: 28px; width: auto; display: block;" />
         </a>
         <nav aria-label="Navegación principal">
           <ul class="nc-nav">
             <li><a href="index.html" class="nc-nav__link">Inicio</a></li>
+            <li><a href="catalogo.html" class="nc-nav__link">Catálogo</a></li>
+            <li><a href="festivales.html" class="nc-nav__link">Festivales</a></li>
             <li><a href="reproduccion.html" class="nc-nav__link">Reproducción</a></li>
-            <li><a href="acceso.html" class="nc-nav__link">Acceso</a></li>
-            <li><a href="perfil.html" class="nc-nav__link" aria-current="page">Perfil y Tokens</a></li>
+            <li><a href="perfil.html" class="nc-nav__link" aria-current="page">Perfil y Planes</a></li>
           </ul>
         </nav>
         <div class="nc-header__actions">
@@ -84,35 +83,35 @@
       <section class="nc-tab-panel" data-panel="planes" role="tabpanel" hidden>
         <h2 class="nc-section__title" style="margin-bottom: 20px;">Planes de suscripción</h2>
         <div class="nc-pricing-grid">
-          <article class="nc-pricing-card">
-            <div>
-              <span class="nc-badge nc-badge--renta" style="margin-bottom: 12px;">RENTA</span>
-              <h3 style="margin: 0 0 8px; font-size: 32px; font-weight: 900;">Por título</h3>
-              <p style="margin: 0; color: var(--nc-text-secondary);">Acceso por 48 horas a estrenos seleccionados y festivales.</p>
-            </div>
-            <button type="button" class="nc-btn nc-btn--secundario nc-btn--full" data-plan-cta="Renta por título">Explorar rentas</button>
-          </article>
-
           <article class="nc-pricing-card nc-pricing-card--featured">
             <div>
-              <span class="nc-badge nc-badge--suscripcion" style="margin-bottom: 12px;">SUSCRIPCIÓN</span>
-              <h3 style="margin: 0 0 8px; font-size: 32px; font-weight: 900;">Mensual</h3>
-              <p style="margin: 0; color: var(--nc-text-secondary);">Catálogo completo de largometrajes, cortometrajes, series y colecciones sin anuncios.</p>
+              <span class="nc-badge nc-badge--suscripcion" style="margin-bottom: 12px;">PLAN MENSUAL</span>
+              <h3 style="margin: 0 0 8px; font-size: 32px; font-weight: 900;">$80 <span style="font-size: 16px; color: var(--nc-text-muted);">MN / mes</span></h3>
+              <p style="margin: 0; color: var(--nc-text-secondary);">Catálogo completo de suscripción, series, infancias y colecciones sin anuncios.</p>
             </div>
-            <button type="button" class="nc-btn nc-btn--primario nc-btn--full" data-plan-cta="Plan Mensual">Elegir plan mensual</button>
+            <button type="button" class="nc-btn nc-btn--primario nc-btn--full" data-plan-cta="Plan Mensual ($80 MN)">Elegir plan mensual</button>
           </article>
 
           <article class="nc-pricing-card">
             <div>
-              <span class="nc-badge nc-badge--suscripcion" style="margin-bottom: 12px;">ANUAL</span>
-              <h3 style="margin: 0 0 8px; font-size: 32px; font-weight: 900;">Anual</h3>
-              <p style="margin: 0; color: var(--nc-text-secondary);">Ahorra dos meses al año con acceso total a muestras y festivales.</p>
+              <span class="nc-badge nc-badge--suscripcion" style="margin-bottom: 12px;">PLAN TRIMESTRAL</span>
+              <h3 style="margin: 0 0 8px; font-size: 32px; font-weight: 900;">$200 <span style="font-size: 16px; color: var(--nc-text-muted);">MN / 3 meses</span></h3>
+              <p style="margin: 0; color: var(--nc-text-secondary);">Ahorra $40 MN por trimestre con acceso total a ciclos y muestras.</p>
             </div>
-            <button type="button" class="nc-btn nc-btn--secundario nc-btn--full" data-plan-cta="Plan Anual">Elegir plan anual</button>
+            <button type="button" class="nc-btn nc-btn--secundario nc-btn--full" data-plan-cta="Plan Trimestral ($200 MN)">Elegir plan trimestral</button>
+          </article>
+
+          <article class="nc-pricing-card">
+            <div>
+              <span class="nc-badge nc-badge--suscripcion" style="margin-bottom: 12px;">PLAN SEMESTRAL</span>
+              <h3 style="margin: 0 0 8px; font-size: 32px; font-weight: 900;">$400 <span style="font-size: 16px; color: var(--nc-text-muted);">MN / 6 meses</span></h3>
+              <p style="margin: 0; color: var(--nc-text-secondary);">Ahorra dos mensualidades al año. Rentas individuales en <strong>$45 MX (48 h)</strong>.</p>
+            </div>
+            <button type="button" class="nc-btn nc-btn--secundario nc-btn--full" data-plan-cta="Plan Semestral ($400 MN)">Elegir plan semestral</button>
           </article>
         </div>
         <p style="text-align: center; color: var(--nc-text-legal); margin-top: 24px;">
-          Todos los precios tienen IVA. Cancela cuando quieras.
+          Todos nuestros precios incluyen IVA. Cancela cuando quieras.
         </p>
       </section>
 
@@ -130,6 +129,8 @@
           <button type="button" class="nc-swatch" data-copy="var(--nc-accent-yellow) /* #FED530 */"><span class="nc-swatch__chip" style="background: #FED530;"></span><span class="nc-swatch__info"><strong>--nc-accent-yellow</strong><span style="color: var(--nc-text-muted);">#FED530</span></span></button>
           <button type="button" class="nc-swatch" data-copy="var(--nc-accent-gold) /* #FFD631 */"><span class="nc-swatch__chip" style="background: #FFD631;"></span><span class="nc-swatch__info"><strong>--nc-accent-gold</strong><span style="color: var(--nc-text-muted);">#FFD631</span></span></button>
           <button type="button" class="nc-swatch" data-copy="var(--nc-accent-amber) /* #E3A73A */"><span class="nc-swatch__chip" style="background: #E3A73A;"></span><span class="nc-swatch__info"><strong>--nc-accent-amber</strong><span style="color: var(--nc-text-muted);">#E3A73A</span></span></button>
+          <button type="button" class="nc-swatch" data-copy="#34D399 /* Badge GRATIS */"><span class="nc-swatch__chip" style="background: #34D399;"></span><span class="nc-swatch__info"><strong>Badge GRATIS</strong><span style="color: var(--nc-text-muted);">#34D399</span></span></button>
+          <button type="button" class="nc-swatch" data-copy="#38BDF8 /* Badge LSM */"><span class="nc-swatch__chip" style="background: #38BDF8;"></span><span class="nc-swatch__info"><strong>Badge LSM</strong><span style="color: var(--nc-text-muted);">#38BDF8</span></span></button>
           <button type="button" class="nc-swatch" data-copy="var(--nc-text-primary) /* #FFFFFF */"><span class="nc-swatch__chip" style="background: #FFFFFF;"></span><span class="nc-swatch__info"><strong>--nc-text-primary</strong><span style="color: var(--nc-text-muted);">#FFFFFF</span></span></button>
           <button type="button" class="nc-swatch" data-copy="var(--nc-text-secondary) /* #E6E6E6 */"><span class="nc-swatch__chip" style="background: #E6E6E6;"></span><span class="nc-swatch__info"><strong>--nc-text-secondary</strong><span style="color: var(--nc-text-muted);">#E6E6E6</span></span></button>
           <button type="button" class="nc-swatch" data-copy="var(--nc-text-muted) /* #B3B3B3 */"><span class="nc-swatch__chip" style="background: #B3B3B3;"></span><span class="nc-swatch__info"><strong>--nc-text-muted</strong><span style="color: var(--nc-text-muted);">#B3B3B3</span></span></button>
@@ -140,9 +141,37 @@
 
     <footer class="nc-footer">
       <div class="nc-contenedor">
-        <div class="nc-footer__legal" style="border-top: 0; padding-top: 0;">
-          <span>Todos los precios tienen IVA. Cancela cuando quieras.</span>
-          <span>Nuestro Cine MX · Perfil y Tokens</span>
+        <div class="nc-footer__grid">
+          <div>
+            <img src="assets/img/logo-ncmx-blanco.webp" alt="Nuestro Cine MX" style="height: 26px; margin-bottom: 12px; display: block;" />
+            <p style="margin: 0; color: var(--nc-text-secondary); font-size: 14px;">
+              Contacto: <a href="mailto:contacto.nuestrocine@imcine.gob.mx" style="color: var(--nc-accent-yellow); text-decoration: none;">contacto.nuestrocine@imcine.gob.mx</a>
+            </p>
+            <div class="nc-footer__inst">
+              <span class="nc-inst-badge">Secretaría de Cultura</span>
+              <span class="nc-inst-badge">IMCINE</span>
+            </div>
+          </div>
+          <div>
+            <h3 style="margin: 0 0 12px; font-size: 16px; font-weight: 900;">Secciones</h3>
+            <ul class="nc-footer__links">
+              <li><a href="bienvenida.html">Bienvenida</a></li>
+              <li><a href="catalogo.html">Catálogo completo</a></li>
+              <li><a href="portal-guia/index.html">Portal del Sistema de Diseño</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="margin: 0 0 12px; font-size: 16px; font-weight: 900;">Apps</h3>
+            <div class="nc-apps-row">
+              <span class="nc-app-badge">Android</span>
+              <span class="nc-app-badge">iOS</span>
+              <span class="nc-app-badge">Android TV</span>
+            </div>
+          </div>
+        </div>
+        <div class="nc-footer__legal">
+          <span>Todos nuestros precios incluyen IVA. Cancela cuando quieras.</span>
+          <span>© 2026 Nuestro Cine MX · IMCINE</span>
         </div>
       </div>
     </footer>

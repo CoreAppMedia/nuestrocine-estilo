@@ -21,7 +21,7 @@
     <header class="docs-header">
       <div class="nc-contenedor docs-header__inner">
         <a href="index.html" class="docs-brand">
-          <img src="assets/img/logo-ncmx-blanco.png" alt="Nuestro Cine MX" class="docs-brand__logo" />
+          <img src="assets/img/logo-ncmx-blanco.webp" alt="Nuestro Cine MX" class="docs-brand__logo" />
           <span class="docs-brand__tag">Sistema de Diseño v1.0</span>
         </a>
         <nav aria-label="Navegación principal de la guía">
@@ -41,10 +41,13 @@
       <aside class="docs-sidebar" aria-label="Plantillas disponibles">
         <p class="docs-sidebar__title">Plantillas</p>
         <ul class="docs-sidebar__list">
-          <li><a href="#plantilla-home" class="docs-sidebar__link is-active">1. Home / Catálogo</a></li>
-          <li><a href="#plantilla-reproduccion" class="docs-sidebar__link">2. Vista de Reproducción</a></li>
-          <li><a href="#plantilla-acceso" class="docs-sidebar__link">3. Iniciar sesión / Registro</a></li>
-          <li><a href="#plantilla-perfil" class="docs-sidebar__link">4. Perfil y Suscripciones</a></li>
+          <li><a href="#plantilla-bienvenida" class="docs-sidebar__link is-active">1. Landing Pre-Login (Bienvenida)</a></li>
+          <li><a href="#plantilla-home" class="docs-sidebar__link">2. Home / Catálogo</a></li>
+          <li><a href="#plantilla-catalogo" class="docs-sidebar__link">3. Catálogo Avanzado (Filtros + LSM)</a></li>
+          <li><a href="#plantilla-festivales" class="docs-sidebar__link">4. Festivales y Colecciones (2:3)</a></li>
+          <li><a href="#plantilla-reproduccion" class="docs-sidebar__link">5. Vista de Reproducción</a></li>
+          <li><a href="#plantilla-acceso" class="docs-sidebar__link">6. Iniciar sesión / Registro</a></li>
+          <li><a href="#plantilla-perfil" class="docs-sidebar__link">7. Perfil y Suscripciones</a></li>
         </ul>
       </aside>
 
@@ -57,6 +60,24 @@
             en vivo dentro del proyecto <code class="docs-inline-code">nuestrocine_estilo</code>.
           </p>
         </header>
+
+        <section id="plantilla-bienvenida" class="docs-section">
+          <div class="docs-section__head">
+            <h2>1. Landing Pública Pre-Login (Bienvenida)</h2>
+            <span class="docs-section__meta">Entrada pública · Email CTA · Tendencias · FAQ</span>
+          </div>
+          <p style="color: var(--nc-text-secondary); line-height: 1.65;">
+            Primera vista que ve el usuario antes de iniciar sesión o registrarse: header público minimalista con
+            selector de idioma y botón <em>Iniciar sesión</em>, hero con mosaico oscuro y captura inline de correo
+            (<code class="docs-inline-code">.nc-email-cta</code>), arco divisor dorado, carrusel numerado
+            <em>Tendencias ahora</em> (<code class="docs-inline-code">.nc-trending-card</code>) con modal de ficha
+            rápida, 4 tarjetas de beneficios (<code class="docs-inline-code">.nc-benefit-card</code>), planes y
+            acordeón accesible de preguntas frecuentes (<code class="docs-inline-code">.nc-accordion</code>).
+          </p>
+          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <a href="../bienvenida.html" class="nc-btn nc-btn--primario">Abrir Landing Pre-Login en vivo →</a>
+          </div>
+        </section>
 
         <section id="plantilla-home" class="docs-section">
           <div class="docs-section__head">
@@ -71,6 +92,37 @@
           </p>
           <div style="display: flex; gap: 12px; flex-wrap: wrap;">
             <a href="../index.html" class="nc-btn nc-btn--primario">Abrir plantilla Home en vivo →</a>
+          </div>
+        </section>
+
+        <section id="plantilla-catalogo" class="docs-section">
+          <div class="docs-section__head">
+            <h2>3. Catálogo Avanzado (Filtros Normalizados + LSM)</h2>
+            <span class="docs-section__meta">Gratis · Suscripción · Renta $45 · LSM · Canjear código</span>
+          </div>
+          <p style="color: var(--nc-text-secondary); line-height: 1.65;">
+            Incluye taxonomía limpia de géneros sin duplicados, filtros por tipo de acceso (<strong>GRATIS</strong>,
+            <strong>SUSCRIPCIÓN</strong>, <strong>RENTA</strong>), formato (largometraje, cortometraje, serie),
+            accesibilidad (<strong>LSM</strong>), ordenamiento, chips activos con botón <em>Borrar todos</em>,
+            búsqueda agrupada (Títulos / Directores / Actores) y modal <em>Canjear código</em>.
+          </p>
+          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <a href="../catalogo.html" class="nc-btn nc-btn--primario">Abrir Catálogo Avanzado →</a>
+          </div>
+        </section>
+
+        <section id="plantilla-festivales" class="docs-section">
+          <div class="docs-section__head">
+            <h2>4. Festivales, Ciclos y Colecciones (Póster 2:3)</h2>
+            <span class="docs-section__meta">ENAC · Shorts México · DOQUMENTA · Colecciones 2:3</span>
+          </div>
+          <p style="color: var(--nc-text-secondary); line-height: 1.65;">
+            Combina carriles <code class="docs-inline-code">16:9</code> para festivales y muestras con la variante
+            vertical de póster <code class="docs-inline-code">2:3</code> (<code class="docs-inline-code">.nc-card--poster</code>)
+            para colecciones editoriales y focos.
+          </p>
+          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <a href="../festivales.html" class="nc-btn nc-btn--primario">Abrir Festivales y Colecciones →</a>
           </div>
         </section>
 
@@ -138,7 +190,7 @@
 
     <footer class="docs-footer">
       <div class="nc-contenedor docs-footer__inner">
-        <img src="assets/img/logo-ncmx-blanco.png" alt="Nuestro Cine MX" class="docs-brand__logo" />
+        <img src="assets/img/logo-ncmx-blanco.webp" alt="Nuestro Cine MX" class="docs-brand__logo" />
         <span style="color: var(--nc-text-legal); font-size: 14px;">Nuestro Cine MX · Plantillas</span>
       </div>
     </footer>

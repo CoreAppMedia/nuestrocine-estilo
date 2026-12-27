@@ -17,17 +17,16 @@
   <body>
     <header class="nc-header">
       <div class="nc-contenedor nc-header__inner">
-        <a href="index.html" class="nc-logo">
-          <span>NUESTRO CINE</span>
-          <span class="nc-logo__eye" aria-hidden="true">◉</span>
-          <span>MX</span>
+        <a href="index.html" aria-label="Nuestro Cine MX Inicio">
+          <img src="assets/img/logo-ncmx-blanco.webp" alt="Nuestro Cine MX" style="height: 28px; width: auto; display: block;" />
         </a>
         <nav aria-label="Navegación principal">
           <ul class="nc-nav">
             <li><a href="index.html" class="nc-nav__link">Inicio</a></li>
+            <li><a href="catalogo.html" class="nc-nav__link">Catálogo</a></li>
+            <li><a href="festivales.html" class="nc-nav__link">Festivales</a></li>
             <li><a href="reproduccion.html" class="nc-nav__link" aria-current="page">Reproducción</a></li>
-            <li><a href="acceso.html" class="nc-nav__link">Acceso</a></li>
-            <li><a href="perfil.html" class="nc-nav__link">Perfil y Tokens</a></li>
+            <li><a href="perfil.html" class="nc-nav__link">Perfil y Planes</a></li>
           </ul>
         </nav>
         <div class="nc-header__actions">
@@ -49,19 +48,43 @@
         </button>
         <div class="nc-hero__scrim"></div>
         <div class="nc-contenedor nc-hero__content">
-          <span class="nc-badge nc-badge--suscripcion">SUSCRIPCIÓN</span>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+            <span class="nc-badge nc-badge--renta">RENTA $45 MX · 48 HRS</span>
+            <span class="nc-badge nc-badge--suscripcion">INCLUIDA EN SUSCRIPCIÓN</span>
+          </div>
           <h1 class="nc-hero__title">El último romántico</h1>
-          <p class="nc-hero__director">Natalia García Agraz</p>
-          <p class="nc-hero__genre">Romance · 1h 51m · 2026</p>
+          <p class="nc-hero__director">Natalia García Agraz · Romance</p>
+          <div class="nc-spec-row" aria-label="Especificaciones técnicas">
+            <span class="nc-spec-pill">2026 · 1h 51m</span>
+            <span class="nc-spec-pill">B</span>
+            <span class="nc-spec-pill">HD</span>
+            <span class="nc-spec-pill">Español</span>
+            <span class="nc-spec-pill">México</span>
+            <span class="nc-spec-pill nc-spec-pill--lsm">LSM disponible</span>
+          </div>
 
-          <div class="nc-action-strip">
-            <button type="button" class="nc-action-tile" onclick="document.getElementById('btn-play-principal').click()">
-              <span aria-hidden="true">▶</span>
-              <span>Reproducir</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px;">
+            <button type="button" class="nc-btn nc-btn--primario" onclick="document.getElementById('btn-play-principal').click()">
+              ▶ Reproducir con Suscripción ($80 MN/mes)
             </button>
+            <button type="button" class="nc-btn nc-btn--fantasma" onclick="window.NC_DEMO.mostrarToast('Flujo de renta iniciado: $45 MX por 48 hrs.')">
+              Réntala en $45 MX por 48 hrs
+            </button>
+          </div>
+
+          <!-- Barra completa de 5 acciones -->
+          <div class="nc-action-strip" style="margin-top: 0;">
             <button type="button" id="btn-mi-lista" class="nc-action-tile" aria-pressed="false">
               <span aria-hidden="true">＋</span>
               <span>Mi lista</span>
+            </button>
+            <button type="button" id="btn-ver-despues" class="nc-action-tile" aria-pressed="false">
+              <span aria-hidden="true">◷</span>
+              <span>Ver después</span>
+            </button>
+            <button type="button" id="btn-me-gusta" class="nc-action-tile" aria-pressed="false">
+              <span aria-hidden="true">♡</span>
+              <span>Me gusta</span>
             </button>
             <a href="#resenas" class="nc-action-tile" style="text-decoration: none;">
               <span aria-hidden="true">★</span>
@@ -86,10 +109,10 @@
               de lluvia, un encuentro inesperado transforma su rutina y lo obliga a mirar hacia el futuro.
             </p>
             <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-              <span class="nc-tag">Romance</span>
-              <span class="nc-tag">Drama</span>
-              <span class="nc-tag">Cine Mexicano</span>
-              <span class="nc-tag">HD 1080p</span>
+              <a href="catalogo.html?genero=Romance" class="nc-tag">Romance</a>
+              <a href="catalogo.html?genero=Drama" class="nc-tag">Drama</a>
+              <a href="catalogo.html?acceso=gratis" class="nc-tag">Cine Mexicano</a>
+              <a href="catalogo.html" class="nc-tag">HD 1080p</a>
             </div>
           </div>
 
@@ -171,6 +194,44 @@
           </article>
         </div>
       </section>
+
+      <!-- Si te gustó, te recomendamos -->
+      <section class="nc-contenedor nc-section" aria-labelledby="titulo-recomendados">
+        <div class="nc-section__header">
+          <h2 id="titulo-recomendados" class="nc-section__title">Si te gustó, te recomendamos</h2>
+          <a href="catalogo.html" class="nc-section__more">Ver catálogo →</a>
+        </div>
+        <div class="nc-grid-cards">
+          <article class="nc-card">
+            <div class="nc-card__poster" style="background: linear-gradient(135deg, #4b2d22, #1a1514);"></div>
+            <a href="reproduccion.html" class="nc-card__link">
+              <div class="nc-card__top"><span class="nc-badge nc-badge--renta">RENTA $45</span></div>
+              <div><h3 class="nc-card__title">Días borrosos</h3><p class="nc-card__meta">Marie Benito · Drama</p></div>
+            </a>
+          </article>
+          <article class="nc-card">
+            <div class="nc-card__poster" style="background: linear-gradient(135deg, #4a3520, #1c1a17);"></div>
+            <a href="reproduccion.html" class="nc-card__link">
+              <div class="nc-card__top"><span class="nc-badge nc-badge--suscripcion">SUSCRIPCIÓN</span></div>
+              <div><h3 class="nc-card__title">Ciudad de ciegos</h3><p class="nc-card__meta">Alberto Cortés · Drama</p></div>
+            </a>
+          </article>
+          <article class="nc-card">
+            <div class="nc-card__poster" style="background: linear-gradient(135deg, #1f3d36, #131a18);"></div>
+            <a href="reproduccion.html" class="nc-card__link">
+              <div class="nc-card__top"><span class="nc-badge nc-badge--gratis">GRATIS</span></div>
+              <div><h3 class="nc-card__title">Cerulia (LSM)</h3><p class="nc-card__meta">Sofía Carrillo · Animación</p></div>
+            </a>
+          </article>
+          <article class="nc-card">
+            <div class="nc-card__poster" style="background: linear-gradient(135deg, #422638, #191519);"></div>
+            <a href="reproduccion.html" class="nc-card__link">
+              <div class="nc-card__top"><span class="nc-badge nc-badge--suscripcion">SUSCRIPCIÓN</span></div>
+              <div><h3 class="nc-card__title">Los insólitos peces gato</h3><p class="nc-card__meta">Claudia Sainte-Luce · Drama</p></div>
+            </a>
+          </article>
+        </div>
+      </section>
     </main>
 
     <!-- Modal reproductor simulado -->
@@ -189,9 +250,37 @@
 
     <footer class="nc-footer">
       <div class="nc-contenedor">
-        <div class="nc-footer__legal" style="border-top: 0; padding-top: 0;">
-          <span>Todos los precios tienen IVA. Cancela cuando quieras.</span>
-          <span>Nuestro Cine MX · Vista de Reproducción</span>
+        <div class="nc-footer__grid">
+          <div>
+            <img src="assets/img/logo-ncmx-blanco.webp" alt="Nuestro Cine MX" style="height: 26px; margin-bottom: 12px; display: block;" />
+            <p style="margin: 0; color: var(--nc-text-secondary); font-size: 14px;">
+              Contacto: <a href="mailto:contacto.nuestrocine@imcine.gob.mx" style="color: var(--nc-accent-yellow); text-decoration: none;">contacto.nuestrocine@imcine.gob.mx</a>
+            </p>
+            <div class="nc-footer__inst">
+              <span class="nc-inst-badge">Secretaría de Cultura</span>
+              <span class="nc-inst-badge">IMCINE</span>
+            </div>
+          </div>
+          <div>
+            <h3 style="margin: 0 0 12px; font-size: 16px; font-weight: 900;">Secciones</h3>
+            <ul class="nc-footer__links">
+              <li><a href="bienvenida.html">Bienvenida</a></li>
+              <li><a href="catalogo.html">Catálogo completo</a></li>
+              <li><a href="festivales.html">Festivales y Colecciones</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="margin: 0 0 12px; font-size: 16px; font-weight: 900;">Apps</h3>
+            <div class="nc-apps-row">
+              <span class="nc-app-badge">Android</span>
+              <span class="nc-app-badge">iOS</span>
+              <span class="nc-app-badge">Android TV</span>
+            </div>
+          </div>
+        </div>
+        <div class="nc-footer__legal">
+          <span>Todos nuestros precios incluyen IVA. Cancela cuando quieras.</span>
+          <span>© 2026 Nuestro Cine MX · IMCINE</span>
         </div>
       </div>
     </footer>

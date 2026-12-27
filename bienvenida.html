@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nuestro Cine MX | Cine mexicano, festivales y series sin límites</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231E1E1E'/><circle cx='16' cy='16' r='8' fill='%23FED530'/><circle cx='16' cy='16' r='3' fill='%231E1E1E'/></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;0,9..40,900;1,9..40,400&family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/maestro.css" />
+    <script src="assets/js/maestro.js" defer></script>
+  </head>
+  <body>
+    <!-- Header público minimalista (sin menú interno de usuario) -->
+    <header class="nc-header nc-header--overlay">
+      <div class="nc-contenedor nc-header__inner">
+        <a href="bienvenida.html" aria-label="Nuestro Cine MX Inicio">
+          <img src="assets/img/logo-ncmx-blanco.webp" alt="Nuestro Cine MX" style="height: 30px; width: auto; display: block;" />
+        </a>
+
+        <div class="nc-header__actions">
+          <label for="lang-top" class="nc-sr-only">Seleccionar idioma</label>
+          <select id="lang-top" class="nc-lang-select">
+            <option value="es" selected>Español</option>
+            <option value="en">English</option>
+          </select>
+          <a href="acceso.html" class="nc-btn nc-btn--primario" style="min-height: 40px; padding: 0 20px;">
+            Iniciar sesión
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- 1. Hero de bienvenida con captura de correo (estilo Netflix MX en Dark Cinema) -->
+      <section class="nc-landing-hero" aria-labelledby="hero-bienvenida-titulo">
+        <!-- Mosaico cinematográfico de fondo -->
+        <div class="nc-landing-hero__mosaic" aria-hidden="true">
+          <div class="nc-landing-hero__tile" style="background: linear-gradient(135deg, #4a3520, #161616);"></div>
+          <div class="nc-landing-hero__tile" style="background: linear-gradient(135deg, #27383a, #121212);"></div>
+          <div class="nc-landing-hero__tile" style="background: linear-gradient(135deg, #422638, #141414);"></div>
+          <div class="nc-landing-hero__tile" style="background: linear-gradient(135deg, #3c3422, #151515);"></div>
+          <div class="nc-landing-hero__tile" style="background: linear-gradient(135deg, #1f3d36, #111111);"></div>
+          <div class="nc-landing-hero__tile" style="background: linear-gradient(135deg, #4b2d22, #161616);"></div>
+          <div class="nc-landing-hero__tile" style="background: linear-gradient(135deg, #2d3448, #121212);"></div>
+          <div class="nc-landing-hero__tile" style="background: linear-gradient(135deg, #3a2b42, #151515);"></div>
+          <div class="nc-landing-hero__tile" style="background: linear-gradient(135deg, #4f3a1f, #141414);"></div>
+          <div class="nc-landing-hero__tile" style="background: linear-gradient(135deg, #243831, #131313);"></div>
+          <div class="nc-landing-hero__tile" style="background: linear-gradient(135deg, #3f2828, #151515);"></div>
+          <div class="nc-landing-hero__tile" style="background: linear-gradient(135deg, #2c2f3f, #121212);"></div>
+        </div>
+        <div class="nc-landing-hero__scrim"></div>
+
+        <div class="nc-contenedor nc-landing-hero__inner">
+          <span class="nc-badge nc-badge--suscripcion">CINE MEXICANO EN STREAMING</span>
+          <h1 id="hero-bienvenida-titulo" class="nc-landing-hero__title">
+            Cine mexicano, festivales y series sin límites
+          </h1>
+          <p class="nc-landing-hero__subtitle">
+            Disfruta largometrajes, documentales y estrenos de IMCINE. Cancela cuando quieras.
+          </p>
+          <p class="nc-landing-hero__copy">
+            ¿Quieres empezar a ver? Ingresa tu correo para crear tu cuenta o reactivar tu suscripción.
+          </p>
+
+          <form class="nc-email-cta" novalidate>
+            <label for="email-hero" class="nc-sr-only">Correo electrónico</label>
+            <input
+              id="email-hero"
+              type="email"
+              class="nc-email-cta__input"
+              placeholder="Correo electrónico"
+              autocomplete="email"
+              required
+            />
+            <button type="submit" class="nc-btn nc-btn--primario nc-email-cta__btn">
+              Comenzar →
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!-- Arco divisor cinematográfico -->
+      <div class="nc-curve-divider" aria-hidden="true"></div>
+
+      <!-- 2. Banner promocional de planes -->
+      <section class="nc-contenedor nc-section" style="padding-bottom: 12px;">
+        <div class="nc-promo-strip">
+          <div>
+            <span class="nc-badge nc-badge--renta" style="margin-bottom: 8px;">SUSCRIPCIÓN O RENTA</span>
+            <h2 style="margin: 0 0 4px; font-size: 22px; font-weight: 900;">
+              Todo el cine mexicano que te apasiona, a tu manera
+            </h2>
+            <p style="margin: 0; color: var(--nc-text-secondary);">
+              Elige acceso ilimitado con el plan Mensual/Anual o renta estrenos y festivales por título.
+            </p>
+          </div>
+          <a href="#planes" class="nc-btn nc-btn--secundario">Ver planes</a>
+        </div>
+      </section>
+
+      <!-- 3. Carrusel Tendencias ahora (con numeración 1..6 y vista previa modal) -->
+      <section class="nc-contenedor nc-section" aria-labelledby="titulo-tendencias">
+        <div class="nc-section__header">
+          <div>
+            <h2 id="titulo-tendencias" class="nc-section__title">Tendencias ahora</h2>
+            <p style="margin: 4px 0 0; color: var(--nc-text-muted); font-size: 14px;">
+              Haz clic en cualquier título para ver su ficha rápida antes de registrarte.
+            </p>
+          </div>
+          <div class="nc-carousel__controls">
+            <button type="button" id="trending-prev" class="nc-btn nc-btn--secundario" style="min-height: 40px; padding: 0 14px;" aria-label="Anterior">←</button>
+            <button type="button" id="trending-next" class="nc-btn nc-btn--secundario" style="min-height: 40px; padding: 0 14px;" aria-label="Siguiente">→</button>
+          </div>
+        </div>
+
+        <div class="nc-carousel">
+          <div id="trending-track" class="nc-carousel__track">
+            <button
+              type="button"
+              class="nc-trending-card"
+              style="background: linear-gradient(135deg, #2d3448 0%, #14161d 100%);"
+              data-titulo="El último romántico"
+              data-meta="Natalia García Agraz · Romance · 1h 51m · 2026"
+              data-sinopsis="Héctor, el empleado de un boliche en la Ciudad de México, descubre una segunda oportunidad en el amor entre luces de neón y noches de lluvia."
+              data-acceso="suscripcion"
+            >
+              <span class="nc-trending-card__rank" aria-hidden="true">1</span>
+              <span class="nc-trending-card__content">
+                <span><span class="nc-badge nc-badge--suscripcion">SUSCRIPCIÓN</span></span>
+                <span>
+                  <strong class="nc-card__title" style="display: block;">El último romántico</strong>
+                  <span class="nc-card__meta">Romance · México</span>
+                </span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="nc-trending-card"
+              style="background: linear-gradient(135deg, #4a3520 0%, #1c1a17 100%);"
+              data-titulo="Ciudad de ciegos"
+              data-meta="Alberto Cortés · Drama · 1h 42m"
+              data-sinopsis="Un departamento en la Ciudad de México es testigo silencioso de las transformaciones íntimas, políticas y culturales de varias décadas."
+              data-acceso="suscripcion"
+            >
+              <span class="nc-trending-card__rank" aria-hidden="true">2</span>
+              <span class="nc-trending-card__content">
+                <span><span class="nc-badge nc-badge--suscripcion">SUSCRIPCIÓN</span></span>
+                <span>
+                  <strong class="nc-card__title" style="display: block;">Ciudad de ciegos</strong>
+                  <span class="nc-card__meta">Drama · Clásico</span>
+                </span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="nc-trending-card"
+              style="background: linear-gradient(135deg, #27383a 0%, #161a1d 100%);"
+              data-titulo="El lugar más pequeño"
+              data-meta="Tatiana Huezo · Documental · 1h 44m"
+              data-sinopsis="Retrato poético y conmovedor de una comunidad que reconstruye su vida y su memoria tras la guerra civil."
+              data-acceso="renta"
+            >
+              <span class="nc-trending-card__rank" aria-hidden="true">3</span>
+              <span class="nc-trending-card__content">
+                <span><span class="nc-badge nc-badge--renta">RENTA</span></span>
+                <span>
+                  <strong class="nc-card__title" style="display: block;">El lugar más pequeño</strong>
+                  <span class="nc-card__meta">Documental · Ariel</span>
+                </span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="nc-trending-card"
+              style="background: linear-gradient(135deg, #422638 0%, #191519 100%);"
+              data-titulo="Los insólitos peces gato"
+              data-meta="Claudia Sainte-Luce · Drama · 1h 29m"
+              data-sinopsis="Claudia, una joven solitaria, encuentra una familia inesperada al conocer a Martha y a sus cuatro hijos."
+              data-acceso="suscripcion"
+            >
+              <span class="nc-trending-card__rank" aria-hidden="true">4</span>
+              <span class="nc-trending-card__content">
+                <span><span class="nc-badge nc-badge--suscripcion">SUSCRIPCIÓN</span></span>
+                <span>
+                  <strong class="nc-card__title" style="display: block;">Los insólitos peces gato</strong>
+                  <span class="nc-card__meta">Drama · Comedia</span>
+                </span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="nc-trending-card"
+              style="background: linear-gradient(135deg, #3a2b42 0%, #151418 100%);"
+              data-titulo="Tóxico"
+              data-meta="Saulė Bliuvaitė · Drama adolescente · 1h 39m"
+              data-sinopsis="Dos adolescentes en una ciudad industrial buscan escapar de su entorno a través de una escuela de modelaje."
+              data-acceso="suscripcion"
+            >
+              <span class="nc-trending-card__rank" aria-hidden="true">5</span>
+              <span class="nc-trending-card__content">
+                <span><span class="nc-badge nc-badge--suscripcion">SUSCRIPCIÓN</span></span>
+                <span>
+                  <strong class="nc-card__title" style="display: block;">Tóxico</strong>
+                  <span class="nc-card__meta">Festivales · Drama</span>
+                </span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="nc-trending-card"
+              style="background: linear-gradient(135deg, #4b2d22 0%, #1a1514 100%);"
+              data-titulo="DOQUMENTA 2026"
+              data-meta="Festival Internacional · Documental · Querétaro"
+              data-sinopsis="Selección oficial de cine documental contemporáneo mexicano y latinoamericano disponible por temporada."
+              data-acceso="renta"
+            >
+              <span class="nc-trending-card__rank" aria-hidden="true">6</span>
+              <span class="nc-trending-card__content">
+                <span><span class="nc-badge nc-badge--renta">RENTA</span></span>
+                <span>
+                  <strong class="nc-card__title" style="display: block;">DOQUMENTA 2026</strong>
+                  <span class="nc-card__meta">Festival · Documental</span>
+                </span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Más motivos para unirte (4 tarjetas de beneficios) -->
+      <section class="nc-contenedor nc-section" aria-labelledby="titulo-motivos">
+        <h2 id="titulo-motivos" class="nc-section__title" style="margin-bottom: 24px;">
+          Más motivos para unirte
+        </h2>
+
+        <div class="nc-benefits-grid">
+          <article class="nc-benefit-card">
+            <div>
+              <h3 style="margin: 0 0 8px; font-size: 20px; font-weight: 900;">Disfruta en cualquier pantalla</h3>
+              <p style="margin: 0; color: var(--nc-text-secondary); line-height: 1.55;">
+                Ve en smart TV, computadora, tableta o teléfono con calidad HD y subtítulos accesibles.
+              </p>
+            </div>
+            <span class="nc-benefit-card__icon" aria-hidden="true">▣</span>
+          </article>
+
+          <article class="nc-benefit-card">
+            <div>
+              <h3 style="margin: 0 0 8px; font-size: 20px; font-weight: 900;">Festivales y muestras</h3>
+              <p style="margin: 0; color: var(--nc-text-secondary); line-height: 1.55;">
+                Accede desde casa a ciclos especiales como MUCIQ, DOQUMENTA y nominadas al Ariel.
+              </p>
+            </div>
+            <span class="nc-benefit-card__icon" aria-hidden="true">★</span>
+          </article>
+
+          <article class="nc-benefit-card">
+            <div>
+              <h3 style="margin: 0 0 8px; font-size: 20px; font-weight: 900;">Catálogo curado de IMCINE</h3>
+              <p style="margin: 0; color: var(--nc-text-secondary); line-height: 1.55;">
+                Largometrajes, cortometrajes, infancias y clásicos restaurados del cine nacional.
+              </p>
+            </div>
+            <span class="nc-benefit-card__icon" aria-hidden="true">▶</span>
+          </article>
+
+          <article class="nc-benefit-card">
+            <div>
+              <h3 style="margin: 0 0 8px; font-size: 20px; font-weight: 900;">Tus listas y reseñas</h3>
+              <p style="margin: 0; color: var(--nc-text-secondary); line-height: 1.55;">
+                Guarda tus películas favoritas, califica con estrellas y comparte tus valoraciones.
+              </p>
+            </div>
+            <span class="nc-benefit-card__icon" aria-hidden="true">♥</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. Planes disponibles -->
+      <section id="planes" class="nc-contenedor nc-section" aria-labelledby="titulo-planes">
+        <h2 id="titulo-planes" class="nc-section__title" style="margin-bottom: 24px;">
+          Elige cómo disfrutar Nuestro Cine MX
+        </h2>
+
+        <div class="nc-pricing-grid">
+          <article class="nc-pricing-card nc-pricing-card--featured">
+            <div>
+              <span class="nc-badge nc-badge--suscripcion" style="margin-bottom: 12px;">PLAN MENSUAL</span>
+              <h3 style="margin: 0 0 8px; font-size: 34px; font-weight: 900;">$80 <span style="font-size: 16px; color: var(--nc-text-muted);">MN / mes</span></h3>
+              <p style="margin: 0; color: var(--nc-text-secondary);">Acceso ilimitado al catálogo de suscripción, series, infancias y colecciones sin anuncios.</p>
+            </div>
+            <a href="acceso.html?modo=registro" class="nc-btn nc-btn--primario nc-btn--full">Suscríbete mensual</a>
+          </article>
+
+          <article class="nc-pricing-card">
+            <div>
+              <span class="nc-badge nc-badge--suscripcion" style="margin-bottom: 12px;">PLAN TRIMESTRAL</span>
+              <h3 style="margin: 0 0 8px; font-size: 34px; font-weight: 900;">$200 <span style="font-size: 16px; color: var(--nc-text-muted);">MN / 3 meses</span></h3>
+              <p style="margin: 0; color: var(--nc-text-secondary);">Ahorra $40 MN cada trimestre con acceso total a ciclos, muestras y estrenos incluidos.</p>
+            </div>
+            <a href="acceso.html?modo=registro" class="nc-btn nc-btn--secundario nc-btn--full">Suscríbete trimestral</a>
+          </article>
+
+          <article class="nc-pricing-card">
+            <div>
+              <span class="nc-badge nc-badge--suscripcion" style="margin-bottom: 12px;">PLAN SEMESTRAL</span>
+              <h3 style="margin: 0 0 8px; font-size: 34px; font-weight: 900;">$400 <span style="font-size: 16px; color: var(--nc-text-muted);">MN / 6 meses</span></h3>
+              <p style="margin: 0; color: var(--nc-text-secondary);">El mejor ahorro semestral. Además, rentas individuales en <strong>$45 MX por 48 h</strong> y títulos <strong>Gratis</strong>.</p>
+            </div>
+            <a href="acceso.html?modo=registro" class="nc-btn nc-btn--secundario nc-btn--full">Suscríbete semestral</a>
+          </article>
+        </div>
+        <p style="text-align: center; color: var(--nc-text-legal); margin-top: 20px;">
+          Todos nuestros precios incluyen IVA. Cancela cuando quieras.
+        </p>
+      </section>
+
+      <!-- 6. Preguntas frecuentes (Acordeón accesible) -->
+      <section class="nc-contenedor nc-section" aria-labelledby="titulo-faq">
+        <h2 id="titulo-faq" class="nc-section__title" style="margin-bottom: 24px;">
+          Preguntas frecuentes
+        </h2>
+
+        <div class="nc-accordion">
+          <div class="nc-accordion__item">
+            <button type="button" class="nc-accordion__trigger" aria-expanded="false" aria-controls="faq-1">
+              <span>¿Qué es Nuestro Cine MX?</span>
+              <span class="nc-accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-1" class="nc-accordion__panel" hidden>
+              Es la plataforma de streaming dedicada a difundir largometrajes, cortometrajes, documentales,
+              series y festivales del cine mexicano e iberoamericano, impulsada con estándares de accesibilidad y calidad HD.
+            </div>
+          </div>
+
+          <div class="nc-accordion__item">
+            <button type="button" class="nc-accordion__trigger" aria-expanded="false" aria-controls="faq-2">
+              <span>¿Cuál es la diferencia entre Suscripción y Renta?</span>
+              <span class="nc-accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-2" class="nc-accordion__panel" hidden>
+              Los títulos marcados con <strong>SUSCRIPCIÓN</strong> están incluidos de forma ilimitada en tu plan mensual o anual.
+              Los títulos con badge <strong>RENTA</strong> se adquieren de forma individual y quedan disponibles durante 48 horas.
+            </div>
+          </div>
+
+          <div class="nc-accordion__item">
+            <button type="button" class="nc-accordion__trigger" aria-expanded="false" aria-controls="faq-3">
+              <span>¿Dónde puedo ver las películas?</span>
+              <span class="nc-accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-3" class="nc-accordion__panel" hidden>
+              Puedes iniciar sesión desde cualquier navegador moderno en computadora, teléfono inteligente, tableta o Smart TV.
+            </div>
+          </div>
+
+          <div class="nc-accordion__item">
+            <button type="button" class="nc-accordion__trigger" aria-expanded="false" aria-controls="faq-4">
+              <span>¿Cómo cancelo mi suscripción?</span>
+              <span class="nc-accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-4" class="nc-accordion__panel" hidden>
+              Sin plazos forzosos: entra a <strong>Perfil → Suscripción</strong> y cancela en dos clics en cualquier momento.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. CTA final de captura de correo -->
+      <section class="nc-contenedor nc-section" style="text-align: center; padding-bottom: 64px;">
+        <p class="nc-landing-hero__copy" style="max-width: 640px; margin: 0 auto 20px;">
+          ¿Listo para descubrir lo mejor del cine mexicano? Ingresa tu correo para crear tu cuenta.
+        </p>
+        <form class="nc-email-cta" novalidate>
+          <label for="email-footer" class="nc-sr-only">Correo electrónico</label>
+          <input
+            id="email-footer"
+            type="email"
+            class="nc-email-cta__input"
+            placeholder="Correo electrónico"
+            autocomplete="email"
+            required
+          />
+          <button type="submit" class="nc-btn nc-btn--primario nc-email-cta__btn">
+            Comenzar →
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <!-- Modal de vista previa de tendencia -->
+    <div id="modal-trending-preview" class="nc-modal" role="dialog" aria-modal="true" aria-labelledby="preview-titulo" hidden>
+      <div class="nc-modal__dialog">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+          <span id="preview-badge" class="nc-badge nc-badge--suscripcion">SUSCRIPCIÓN</span>
+          <button type="button" id="btn-cerrar-trending" class="nc-btn nc-btn--secundario" style="min-height: 36px; padding: 0 14px;">Cerrar (Esc)</button>
+        </div>
+        <h2 id="preview-titulo" style="margin: 0 0 6px; font-size: 28px; font-weight: 900;">Título</h2>
+        <p id="preview-meta" style="margin: 0 0 16px; color: var(--nc-text-muted); font-size: 14px;"></p>
+        <p id="preview-sinopsis" style="margin: 0 0 24px; color: var(--nc-text-secondary); line-height: 1.65;"></p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+          <a href="acceso.html?modo=registro" class="nc-btn nc-btn--primario">Comenzar ahora →</a>
+          <a href="reproduccion.html" class="nc-btn nc-btn--secundario">Ver ficha completa</a>
+        </div>
+      </div>
+    </div>
+
+    <footer class="nc-footer">
+      <div class="nc-contenedor">
+        <div class="nc-footer__grid">
+          <div>
+            <img src="assets/img/logo-ncmx-blanco.webp" alt="Nuestro Cine MX" style="height: 26px; margin-bottom: 12px; display: block;" />
+            <p style="margin: 0; color: var(--nc-text-secondary); max-width: 380px; line-height: 1.6;">
+              Contacto: <a href="mailto:contacto.nuestrocine@imcine.gob.mx" style="color: var(--nc-accent-yellow); text-decoration: none;">contacto.nuestrocine@imcine.gob.mx</a>
+            </p>
+            <div class="nc-footer__inst">
+              <span class="nc-inst-badge">Secretaría de Cultura</span>
+              <span class="nc-inst-badge">IMCINE</span>
+            </div>
+          </div>
+          <div>
+            <h3 style="margin: 0 0 12px; font-size: 16px; font-weight: 900;">Explorar</h3>
+            <ul class="nc-footer__links">
+              <li><a href="acceso.html">Iniciar sesión</a></li>
+              <li><a href="catalogo.html">Catálogo (Gratis / Renta / Suscripción)</a></li>
+              <li><a href="festivales.html">Festivales y Colecciones</a></li>
+              <li><a href="portal-guia/index.html">Portal del Sistema de Diseño</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="margin: 0 0 12px; font-size: 16px; font-weight: 900;">Apps e Idioma</h3>
+            <div class="nc-apps-row" style="margin-bottom: 12px;">
+              <span class="nc-app-badge">Android</span>
+              <span class="nc-app-badge">iOS</span>
+              <span class="nc-app-badge">Android TV</span>
+            </div>
+            <label for="lang-footer" class="nc-sr-only">Idioma del sitio</label>
+            <select id="lang-footer" class="nc-lang-select">
+              <option value="es" selected>Español</option>
+              <option value="en">English</option>
+            </select>
+          </div>
+        </div>
+        <div class="nc-footer__legal">
+          <span>Todos nuestros precios incluyen IVA. Cancela cuando quieras.</span>
+          <span>© 2026 Nuestro Cine MX · IMCINE · Legal / ARCO</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

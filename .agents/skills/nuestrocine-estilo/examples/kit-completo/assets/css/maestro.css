@@ -924,6 +924,569 @@ main {
   font-size: 14px;
 }
 
+/* ==========================================================================
+   10. Componentes de Landing Pública (Pre-Login estilo streaming)
+       - .nc-landing-hero + arco divisor cinematográfico
+       - .nc-email-cta (captura de correo inline)
+       - .nc-carousel + .nc-trending-card (carrusel numerado con flechas)
+       - .nc-benefit-card (tarjetas de propuesta de valor)
+       - .nc-accordion (preguntas frecuentes accesibles)
+   ========================================================================== */
+.nc-header--overlay {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.92) 0%, rgba(0, 0, 0, 0.55) 70%, rgba(0, 0, 0, 0) 100%);
+  border-bottom: 0;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+}
+
+.nc-lang-select {
+  height: 40px;
+  padding: 0 14px;
+  border-radius: var(--nc-radius-md);
+  background-color: rgba(39, 39, 39, 0.9);
+  color: var(--nc-text-primary);
+  border: 1px solid var(--nc-border-subtle);
+  font-family: var(--nc-font-sans);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nc-landing-hero {
+  position: relative;
+  min-height: 82vh;
+  padding: 152px 0 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 25%, rgba(254, 213, 48, 0.18) 0%, rgba(0, 0, 0, 0) 50%),
+    radial-gradient(circle at 18% 72%, rgba(227, 167, 58, 0.14) 0%, rgba(0, 0, 0, 0) 45%),
+    linear-gradient(180deg, #0b0b0b 0%, #1c1812 52%, #111111 100%);
+}
+
+.nc-landing-hero__mosaic {
+  position: absolute;
+  inset: 0;
+  opacity: 0.24;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+  padding: 10px;
+  transform: scale(1.06) rotate(-2deg);
+  pointer-events: none;
+}
+
+.nc-landing-hero__tile {
+  border-radius: var(--nc-radius-md);
+  min-height: 160px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.nc-landing-hero__scrim {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0.88) 78%, #1E1E1E 100%);
+  pointer-events: none;
+}
+
+.nc-landing-hero__inner {
+  position: relative;
+  z-index: 2;
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.nc-landing-hero__title {
+  margin: 14px 0 16px;
+  font-size: clamp(36px, 5.2vw, 62px);
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+
+.nc-landing-hero__subtitle {
+  margin: 0 0 12px;
+  font-size: clamp(18px, 2vw, 22px);
+  font-weight: 700;
+  color: var(--nc-text-primary);
+}
+
+.nc-landing-hero__copy {
+  margin: 0 0 24px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--nc-text-secondary);
+}
+
+.nc-curve-divider {
+  height: 4px;
+  background: linear-gradient(90deg, rgba(254, 213, 48, 0) 0%, var(--nc-accent-amber) 25%, var(--nc-accent-yellow) 50%, var(--nc-accent-amber) 75%, rgba(254, 213, 48, 0) 100%);
+  box-shadow: 0 -10px 36px rgba(254, 213, 48, 0.35);
+}
+
+/* Componente: Email Capture CTA */
+.nc-email-cta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.nc-email-cta__input {
+  flex: 1 1 300px;
+  height: 54px;
+  padding: 0 18px;
+  background-color: rgba(39, 39, 39, 0.92);
+  color: var(--nc-text-primary);
+  border: 1px solid var(--nc-border-subtle);
+  border-radius: var(--nc-radius-md);
+  font-family: var(--nc-font-sans);
+  font-size: 16px;
+}
+
+.nc-email-cta__input::placeholder {
+  color: var(--nc-text-subtle);
+}
+
+.nc-email-cta__input:focus-visible {
+  outline: 2px solid var(--nc-accent-yellow);
+  outline-offset: 2px;
+}
+
+.nc-email-cta__btn {
+  min-height: 54px;
+  padding: 0 28px;
+  font-size: 18px;
+  font-weight: 900;
+}
+
+/* Banner promocional */
+.nc-promo-strip {
+  background: linear-gradient(120deg, #2a2416 0%, #242424 55%, #2e2e2e 100%);
+  border: 1px solid rgba(254, 213, 48, 0.35);
+  border-radius: var(--nc-radius-lg);
+  padding: 22px 28px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  box-shadow: var(--nc-shadow-sm);
+}
+
+/* Componente: Carrusel de Tendencias numerado */
+.nc-carousel {
+  position: relative;
+}
+
+.nc-carousel__track {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 8px 4px 16px;
+  scrollbar-width: none;
+}
+
+.nc-carousel__track::-webkit-scrollbar {
+  display: none;
+}
+
+.nc-trending-card {
+  position: relative;
+  flex: 0 0 260px;
+  aspect-ratio: 16 / 10;
+  border-radius: var(--nc-radius-md);
+  overflow: hidden;
+  scroll-snap-align: start;
+  background-color: var(--nc-bg-surface);
+  border: 1px solid var(--nc-border-subtle);
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+  color: var(--nc-text-primary);
+  box-shadow: var(--nc-shadow-sm);
+  transition: transform var(--nc-transition), border-color var(--nc-transition), box-shadow var(--nc-transition);
+}
+
+.nc-trending-card:hover {
+  transform: translateY(-4px) scale(1.02);
+  border-color: var(--nc-accent-yellow);
+  box-shadow: var(--nc-shadow-lg);
+}
+
+.nc-trending-card__rank {
+  position: absolute;
+  left: 10px;
+  bottom: 4px;
+  font-size: 76px;
+  font-weight: 900;
+  line-height: 0.9;
+  color: rgba(30, 30, 30, 0.85);
+  -webkit-text-stroke: 2px var(--nc-accent-yellow);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.nc-trending-card__content {
+  position: absolute;
+  inset: 0;
+  background: var(--nc-grad-card);
+  padding: 12px 14px 12px 62px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  z-index: 2;
+}
+
+.nc-carousel__controls {
+  display: flex;
+  gap: 8px;
+}
+
+/* Componente: Tarjetas de beneficios */
+.nc-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.nc-benefit-card {
+  background: linear-gradient(155deg, #28241b 0%, var(--nc-bg-surface) 58%, #1c1c1c 100%);
+  border: 1px solid var(--nc-border-subtle);
+  border-radius: var(--nc-radius-lg);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.nc-benefit-card__icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--nc-radius-md);
+  background-color: rgba(254, 213, 48, 0.14);
+  border: 1px solid rgba(254, 213, 48, 0.35);
+  color: var(--nc-accent-yellow);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  align-self: flex-end;
+}
+
+/* Componente: Acordeón FAQ accesible */
+.nc-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.nc-accordion__item {
+  background-color: var(--nc-bg-input);
+  border: 1px solid var(--nc-border-subtle);
+  border-radius: var(--nc-radius-md);
+  overflow: hidden;
+}
+
+.nc-accordion__trigger {
+  width: 100%;
+  padding: 20px 24px;
+  background: transparent;
+  border: 0;
+  color: var(--nc-text-primary);
+  font-family: var(--nc-font-sans);
+  font-size: 19px;
+  font-weight: 700;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  cursor: pointer;
+  transition: background-color var(--nc-transition);
+}
+
+.nc-accordion__trigger:hover {
+  background-color: var(--nc-bg-elevated);
+}
+
+.nc-accordion__icon {
+  font-size: 26px;
+  line-height: 1;
+  color: var(--nc-accent-yellow);
+  transition: transform var(--nc-transition);
+}
+
+.nc-accordion__trigger[aria-expanded="true"] .nc-accordion__icon {
+  transform: rotate(45deg);
+}
+
+.nc-accordion__panel {
+  padding: 0 24px 20px;
+  color: var(--nc-text-secondary);
+  font-size: 16px;
+  line-height: 1.65;
+  border-top: 1px solid var(--nc-border-subtle);
+  padding-top: 16px;
+}
+
+.nc-accordion__panel[hidden] {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .nc-benefits-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 576px) {
+  .nc-benefits-grid {
+    grid-template-columns: 1fr;
+  }
+  .nc-landing-hero {
+    padding: 132px 0 72px;
+  }
+  .nc-email-cta__btn {
+    width: 100%;
+  }
+}
+
+/* ==========================================================================
+   11. Complementos v2.0 (Auditoría nuestrocine.mx)
+       - Badges GRATIS y LSM, pills técnicos (B, HD, Español, México)
+       - Tarjetas póster verticales 2:3 (Colecciones / Festivales)
+       - Barra avanzada de filtros de catálogo + chips activos
+       - Toggle Mostrar/Ocultar contraseña y búsqueda agrupada
+       - Footer institucional Secretaría de Cultura · IMCINE + Apps
+   ========================================================================== */
+.nc-badge--gratis {
+  background-color: #34D399;
+  color: var(--nc-bg-primary);
+  border-radius: var(--nc-radius-sm);
+  padding: 4px 10px;
+}
+
+.nc-badge--lsm {
+  background-color: #38BDF8;
+  color: var(--nc-bg-primary);
+  border-radius: var(--nc-radius-xs);
+  padding: 3px 8px;
+  font-size: 11px;
+}
+
+.nc-spec-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 22px;
+}
+
+.nc-spec-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: var(--nc-radius-xs);
+  border: 1px solid var(--nc-text-muted);
+  background-color: rgba(0, 0, 0, 0.55);
+  color: var(--nc-text-primary);
+  font-family: var(--nc-font-meta);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.nc-spec-pill--lsm {
+  border-color: #38BDF8;
+  color: #38BDF8;
+}
+
+/* Tarjetas póster verticales 2:3 (Colecciones y Destacados) */
+.nc-grid-posters {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.nc-card--poster {
+  aspect-ratio: 2 / 3;
+}
+
+/* Barra de filtros avanzada de Catálogo */
+.nc-catalog-toolbar {
+  background-color: var(--nc-bg-surface);
+  border: 1px solid var(--nc-border-subtle);
+  border-radius: var(--nc-radius-lg);
+  padding: 20px;
+  margin-bottom: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 14px;
+  align-items: end;
+}
+
+.nc-select {
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  background-color: var(--nc-bg-input);
+  color: var(--nc-text-primary);
+  border: 1px solid var(--nc-border-subtle);
+  border-radius: var(--nc-radius-sm);
+  font-family: var(--nc-font-sans);
+  font-size: 15px;
+}
+
+.nc-select:focus-visible {
+  outline: 2px solid var(--nc-accent-yellow);
+  outline-offset: 2px;
+}
+
+.nc-active-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.nc-active-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: var(--nc-radius-pill);
+  border: 1px solid var(--nc-accent-yellow);
+  background-color: rgba(254, 213, 48, 0.12);
+  color: var(--nc-text-primary);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Toggle Mostrar / Ocultar contraseña */
+.nc-password-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.nc-password-wrap .nc-input {
+  padding-right: 92px;
+}
+
+.nc-password-toggle {
+  position: absolute;
+  right: 8px;
+  height: 30px;
+  padding: 0 10px;
+  border: 1px solid var(--nc-border-subtle);
+  border-radius: var(--nc-radius-xs);
+  background-color: var(--nc-bg-elevated);
+  color: var(--nc-text-secondary);
+  font-family: var(--nc-font-sans);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nc-password-toggle:hover {
+  color: var(--nc-accent-yellow);
+  border-color: var(--nc-accent-yellow);
+}
+
+/* Grupos de búsqueda por entidad */
+.nc-search-group__title {
+  margin: 14px 0 6px;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--nc-accent-yellow);
+}
+
+/* Bloque institucional y ecosistema de Apps en Footer */
+.nc-footer__inst {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.nc-inst-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: var(--nc-radius-sm);
+  border: 1px solid var(--nc-border-subtle);
+  background-color: var(--nc-bg-surface);
+  color: var(--nc-text-primary);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.nc-apps-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.nc-app-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--nc-radius-sm);
+  background-color: var(--nc-bg-surface);
+  border: 1px solid var(--nc-border-subtle);
+  color: var(--nc-text-secondary);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nc-app-badge:hover {
+  border-color: var(--nc-accent-yellow);
+  color: var(--nc-accent-yellow);
+}
+
+/* Tag clicable */
+a.nc-tag {
+  text-decoration: none;
+  transition: background-color var(--nc-transition), color var(--nc-transition);
+}
+
+a.nc-tag:hover {
+  background-color: var(--nc-accent-yellow);
+  color: var(--nc-bg-primary);
+}
+
+@media (max-width: 1024px) {
+  .nc-grid-posters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 576px) {
+  .nc-grid-posters {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 1024px) {
   .nc-grid-cards {
     grid-template-columns: repeat(2, minmax(0, 1fr));

@@ -17,18 +17,17 @@
   <body>
     <header class="nc-header">
       <div class="nc-contenedor nc-header__inner">
-        <a href="index.html" class="nc-logo" aria-label="Nuestro Cine MX Inicio">
-          <span>NUESTRO CINE</span>
-          <span class="nc-logo__eye" aria-hidden="true">◉</span>
-          <span>MX</span>
+        <a href="index.html" aria-label="Nuestro Cine MX Inicio">
+          <img src="assets/img/logo-ncmx-blanco.webp" alt="Nuestro Cine MX" style="height: 28px; width: auto; display: block;" />
         </a>
 
         <nav aria-label="Navegación principal">
           <ul class="nc-nav">
             <li><a href="index.html" class="nc-nav__link" aria-current="page">Inicio</a></li>
+            <li><a href="catalogo.html" class="nc-nav__link">Catálogo</a></li>
+            <li><a href="festivales.html" class="nc-nav__link">Festivales</a></li>
             <li><a href="reproduccion.html" class="nc-nav__link">Reproducción</a></li>
-            <li><a href="acceso.html" class="nc-nav__link">Acceso</a></li>
-            <li><a href="perfil.html" class="nc-nav__link">Perfil y Tokens</a></li>
+            <li><a href="perfil.html" class="nc-nav__link">Perfil y Planes</a></li>
           </ul>
         </nav>
 
@@ -76,6 +75,7 @@
 
         <div class="nc-filter-bar" role="group" aria-label="Filtrar catálogo">
           <button type="button" class="nc-filter-pill" data-filtro="todos" aria-pressed="true">Todos</button>
+          <button type="button" class="nc-filter-pill" data-filtro="gratis" aria-pressed="false">Gratis</button>
           <button type="button" class="nc-filter-pill" data-filtro="suscripcion" aria-pressed="false">Suscripción</button>
           <button type="button" class="nc-filter-pill" data-filtro="renta" aria-pressed="false">Renta</button>
           <button type="button" class="nc-filter-pill" data-filtro="largometraje" aria-pressed="false">Largometrajes</button>
@@ -181,16 +181,19 @@
             </a>
           </article>
 
-          <article class="nc-card" data-acceso="suscripcion" data-categoria="largometraje">
+          <article class="nc-card" data-acceso="gratis" data-categoria="largometraje">
             <div class="nc-card__poster" style="background: linear-gradient(135deg, #2d3448 0%, #14161d 100%);"></div>
             <a href="reproduccion.html" class="nc-card__link">
               <div class="nc-card__top">
-                <span class="nc-badge nc-badge--suscripcion">SUSCRIPCIÓN</span>
-                <span class="nc-card__year">1h 51m</span>
+                <span style="display: flex; gap: 6px;">
+                  <span class="nc-badge nc-badge--gratis">GRATIS</span>
+                  <span class="nc-badge nc-badge--lsm">LSM</span>
+                </span>
+                <span class="nc-card__year">13m</span>
               </div>
               <div>
-                <h3 class="nc-card__title">El último romántico</h3>
-                <p class="nc-card__meta">Natalia García Agraz · Romance</p>
+                <h3 class="nc-card__title">Cerulia (LSM)</h3>
+                <p class="nc-card__meta">Sofía Carrillo · Animación</p>
               </div>
             </a>
           </article>
@@ -215,36 +218,36 @@
       <div class="nc-contenedor">
         <div class="nc-footer__grid">
           <div>
-            <p class="nc-logo" style="margin: 0 0 12px;">NUESTRO CINE <span class="nc-logo__eye">◉</span> MX</p>
+            <img src="assets/img/logo-ncmx-blanco.webp" alt="Nuestro Cine MX" style="height: 26px; margin-bottom: 12px; display: block;" />
             <p style="margin: 0 0 12px; color: var(--nc-text-secondary); max-width: 420px; line-height: 1.6;">
-              Plataforma de cine mexicano impulsada con el sistema visual oscuro extraído de Figma (<code style="color: var(--nc-accent-yellow);">nuestrocine-estilo</code>).
+              Contacto oficial: <a href="mailto:contacto.nuestrocine@imcine.gob.mx" style="color: var(--nc-accent-yellow); text-decoration: none;">contacto.nuestrocine@imcine.gob.mx</a>
             </p>
-            <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-              <span class="nc-tag">Cine Mexicano</span>
-              <span class="nc-tag">Festivales</span>
-              <span class="nc-tag">Documental</span>
+            <div class="nc-footer__inst">
+              <span class="nc-inst-badge">Secretaría de Cultura</span>
+              <span class="nc-inst-badge">IMCINE</span>
             </div>
           </div>
           <div>
-            <h3 style="margin: 0 0 12px; font-size: 16px; font-weight: 900;">Vistas del muestrario</h3>
+            <h3 style="margin: 0 0 12px; font-size: 16px; font-weight: 900;">Vistas del sistema</h3>
             <ul class="nc-footer__links">
-              <li><a href="index.html">Inicio y Catálogo</a></li>
-              <li><a href="reproduccion.html">Vista de Reproducción</a></li>
-              <li><a href="acceso.html">Iniciar sesión / Registro</a></li>
-              <li><a href="perfil.html">Perfil, Planes y Tokens</a></li>
+              <li><a href="bienvenida.html">Bienvenida (Pre-Login)</a></li>
+              <li><a href="catalogo.html">Catálogo (Gratis / Renta / Suscripción)</a></li>
+              <li><a href="festivales.html">Festivales y Colecciones</a></li>
+              <li><a href="portal-guia/index.html">Portal del Sistema de Diseño</a></li>
             </ul>
           </div>
           <div>
-            <h3 style="margin: 0 0 12px; font-size: 16px; font-weight: 900;">Contacto</h3>
-            <ul class="nc-footer__links">
-              <li><a href="perfil.html">Suscripciones y pagos</a></li>
-              <li><a href="acceso.html">Soporte a usuarios</a></li>
-            </ul>
+            <h3 style="margin: 0 0 12px; font-size: 16px; font-weight: 900;">Disponible en apps</h3>
+            <div class="nc-apps-row">
+              <span class="nc-app-badge">Android</span>
+              <span class="nc-app-badge">iOS</span>
+              <span class="nc-app-badge">Android TV</span>
+            </div>
           </div>
         </div>
         <div class="nc-footer__legal">
-          <span>Todos los precios tienen IVA. Cancela cuando quieras.</span>
-          <span>Nuestro Cine MX · Sistema de Diseño v1</span>
+          <span>Todos nuestros precios incluyen IVA. Cancela cuando quieras.</span>
+          <span>© 2026 Nuestro Cine MX · IMCINE</span>
         </div>
       </div>
     </footer>

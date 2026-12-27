@@ -80,6 +80,7 @@ Tokens esenciales:
 3. **Tarjetas de catálogo (16:9):** proporción `16:9` (`319×179px`, 4 columnas con `gap: 16px`), scrim inferior oscuro (`--nc-grad-card`), título en `DM Sans Black 16px/20px` blanco y badge opcional (`SUSCRIPCIÓN` en `#FED530` con `r: 5px` o `RENTA` en `#E3A73A` con `r: 21px`, texto `#1E1E1E` `13px Black`).
 4. **Formularios y autenticación:** campos sin borde duro en `#272727` (`height: 42px`), etiquetas arriba en `DM Sans Black 24px` blanco, botones principales en `#FED530` (`height: 42px`, `border-radius: 8px`, texto `#1E1E1E` `16px Medium`).
 5. **Accesibilidad:** mantener contraste alto (`#1E1E1E` sobre `#FED530` supera WCAG AAA; `#FFFFFF` y `#E6E6E6` sobre `#1E1E1E` superan WCAG AAA), `focus-visible` visible en `#FED530`, `<label>` asociados y navegación completa por teclado.
+6. **Optimización de activos (`.webp`):** convertir y servir siempre logotipos e imágenes raster en formato **`.webp`** (conservando el original en la misma carpeta como respaldo) para reducir peso y acelerar el renderizado.
 
 ---
 

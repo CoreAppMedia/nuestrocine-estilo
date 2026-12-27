@@ -67,3 +67,9 @@ Referencia de componentes y patrones extraídos de las **38 pantallas** de `High
 
 ### 2.8 Footer (`478px` de altura de referencia)
 - Fondo oscuro `#2E2E2E` / `#141414` separado del contenido principal, logotipo de Nuestro Cine MX / IMCINE, columnas de navegación, información de contacto (`Dirección`, teléfono), redes sociales y aviso legal/IVA en `#929292`.
+
+### 2.9 Componentes de Landing Pública Pre-Login (`bienvenida.html`)
+- **Captura de correo inline (`.nc-email-cta`):** input `#272727` (`height: 54px`, `r: 8px`) + botón primario `#FED530` (`Comenzar →`) que valida y redirige a `acceso.html?modo=registro&email=...`.
+- **Carrusel de Tendencias numerado (`.nc-carousel` / `.nc-trending-card`):** tarjetas `16:10` con numeral delineado en `#FED530` (`1`–`6`), controles anterior/siguiente y modal de ficha rápida al hacer clic.
+- **Tarjetas de Beneficios (`.nc-benefit-card`):** rejilla de 4 columnas con gradiente oscuro e icono destacado en `#FED530`.
+- **Acordeón FAQ accesible (`.nc-accordion`):** filas `#272727` con `aria-expanded`, `aria-controls`, panel colapsable e icono `+` rotativo en `#FED530`.

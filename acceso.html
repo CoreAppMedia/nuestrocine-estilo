@@ -17,24 +17,18 @@
   <body>
     <header class="nc-header">
       <div class="nc-contenedor nc-header__inner">
-        <a href="index.html" class="nc-btn nc-btn--fantasma" style="min-height: 38px; padding: 0 16px;">← Volver al inicio</a>
-        <a href="index.html" class="nc-logo">
-          <span>NUESTRO CINE</span>
-          <span class="nc-logo__eye" aria-hidden="true">◉</span>
-          <span>MX</span>
+        <a href="bienvenida.html" class="nc-btn nc-btn--fantasma" style="min-height: 38px; padding: 0 16px;">← Volver al inicio</a>
+        <a href="bienvenida.html" aria-label="Nuestro Cine MX Inicio">
+          <img src="assets/img/logo-ncmx-blanco.webp" alt="Nuestro Cine MX" style="height: 28px; width: auto; display: block;" />
         </a>
-        <a href="perfil.html" class="nc-nav__link">Perfil y Tokens</a>
+        <a href="catalogo.html" class="nc-nav__link">Explorar catálogo</a>
       </div>
     </header>
 
     <main class="nc-contenedor">
       <section class="nc-auth-shell" aria-labelledby="titulo-auth">
         <div style="text-align: center; margin-bottom: 28px;">
-          <p class="nc-logo" style="font-size: 28px; margin: 0 0 12px;">
-            <span>NUESTRO CINE</span>
-            <span class="nc-logo__eye">◉</span>
-            <span>MX</span>
-          </p>
+          <img src="assets/img/logo-ncmx-blanco.webp" alt="Nuestro Cine MX" style="height: 36px; width: auto; margin: 0 auto 16px; display: block;" />
           <h1 id="titulo-auth" style="margin: 0 0 16px; font-size: 28px; font-weight: 900;">Iniciar sesión</h1>
           <div style="display: inline-flex; gap: 8px;">
             <button type="button" id="btn-modo-login" class="nc-filter-pill" aria-pressed="true">Iniciar sesión</button>
@@ -55,7 +49,23 @@
 
           <div class="nc-field">
             <label for="auth-password" class="nc-label">Contraseña</label>
-            <input id="auth-password" type="password" class="nc-input" placeholder="••••••••" autocomplete="current-password" required />
+            <div class="nc-password-wrap">
+              <input id="auth-password" type="password" class="nc-input" placeholder="••••••••" autocomplete="current-password" required />
+              <button type="button" class="nc-password-toggle" data-toggle-password="auth-password">Mostrar</button>
+            </div>
+            <p style="margin: 6px 0 0; font-size: 13px; color: var(--nc-text-muted);">
+              Al menos 8 caracteres, un número y un carácter especial (@, #, $, etc.).
+            </p>
+          </div>
+
+          <!-- Checkbox legal ANTES del botón Enviar (corrige el error UX de producción) -->
+          <div class="nc-field" style="margin-bottom: 18px;">
+            <label style="display: flex; align-items: flex-start; gap: 10px; font-size: 14px; color: var(--nc-text-secondary); cursor: pointer;">
+              <input id="auth-terminos" type="checkbox" style="margin-top: 3px; width: 16px; height: 16px; accent-color: var(--nc-accent-yellow);" />
+              <span>
+                He leído y acepto los <a href="https://www.nuestrocine.mx/legal" target="_blank" rel="noopener noreferrer" style="color: var(--nc-accent-yellow);">Términos, Aviso de Privacidad y Cookies</a>.
+              </span>
+            </label>
           </div>
 
           <p style="text-align: center; margin: 0 0 20px;">
@@ -80,9 +90,13 @@
 
     <footer class="nc-footer">
       <div class="nc-contenedor">
-        <div class="nc-footer__legal" style="border-top: 0; padding-top: 0;">
-          <span>Acceso seguro · Nuestro Cine MX</span>
-          <span>Paleta Figma: #1E1E1E · #272727 · #FED530</span>
+        <div class="nc-footer__legal" style="border-top: 0; padding-top: 0; align-items: center;">
+          <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+            <img src="assets/img/logo-ncmx-blanco.webp" alt="Nuestro Cine MX" style="height: 22px; display: block;" />
+            <span class="nc-inst-badge">Secretaría de Cultura</span>
+            <span class="nc-inst-badge">IMCINE</span>
+          </div>
+          <span>© 2026 Nuestro Cine MX · Acceso seguro</span>
         </div>
       </div>
     </footer>

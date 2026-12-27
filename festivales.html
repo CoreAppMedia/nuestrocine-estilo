@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Festivales y Colecciones | Nuestro Cine MX</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231E1E1E'/><circle cx='16' cy='16' r='8' fill='%23FED530'/><circle cx='16' cy='16' r='3' fill='%231E1E1E'/></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;0,9..40,900;1,9..40,400&family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/maestro.css" />
+    <script src="assets/js/maestro.js" defer></script>
+  </head>
+  <body>
+    <header class="nc-header">
+      <div class="nc-contenedor nc-header__inner">
+        <a href="index.html" aria-label="Nuestro Cine MX Inicio">
+          <img src="assets/img/logo-ncmx-blanco.webp" alt="Nuestro Cine MX" style="height: 28px; width: auto; display: block;" />
+        </a>
+
+        <nav aria-label="Navegación principal">
+          <ul class="nc-nav">
+            <li><a href="index.html" class="nc-nav__link">Inicio</a></li>
+            <li><a href="catalogo.html" class="nc-nav__link">Catálogo</a></li>
+            <li><a href="festivales.html" class="nc-nav__link" aria-current="page">Festivales y Colecciones</a></li>
+            <li><a href="reproduccion.html" class="nc-nav__link">Reproducción</a></li>
+            <li><a href="perfil.html" class="nc-nav__link">Perfil y Planes</a></li>
+          </ul>
+        </nav>
+
+        <div class="nc-header__actions">
+          <a href="perfil.html" class="nc-profile-pill">
+            <span class="nc-avatar" aria-hidden="true">OV</span>
+            <span>Usuario</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero editorial de Festivales -->
+      <section class="nc-hero" style="min-height: 360px;">
+        <div class="nc-hero__scrim"></div>
+        <div class="nc-contenedor nc-hero__content">
+          <span class="nc-badge nc-badge--suscripcion">FESTIVALES, CICLOS Y MUESTRAS</span>
+          <h1 class="nc-hero__title" style="font-size: clamp(36px, 4.6vw, 56px);">Festivales y Colecciones</h1>
+          <p class="nc-hero__genre" style="margin-bottom: 0;">
+            Curaduría editorial de IMCINE, muestras universitarias y colecciones temáticas en formato póster 2:3.
+          </p>
+        </div>
+      </section>
+
+      <!-- 1. Festivales y Ciclos (16:9) -->
+      <section class="nc-contenedor nc-section" aria-labelledby="titulo-festivales">
+        <div class="nc-section__header">
+          <h2 id="titulo-festivales" class="nc-section__title">Festivales, ciclos y muestras</h2>
+          <a href="catalogo.html" class="nc-section__more">Explorar catálogo →</a>
+        </div>
+
+        <div class="nc-grid-cards">
+          <article class="nc-card">
+            <div class="nc-card__poster" style="background: linear-gradient(135deg, #4f3a1f, #151515);"></div>
+            <a href="catalogo.html" class="nc-card__link">
+              <div class="nc-card__top"><span class="nc-badge nc-badge--gratis">GRATIS</span></div>
+              <div>
+                <h3 class="nc-card__title">ENAC 2026</h3>
+                <p class="nc-card__meta">Muestra Fílmica Universitaria</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="nc-card">
+            <div class="nc-card__poster" style="background: linear-gradient(135deg, #27383a, #14181a);"></div>
+            <a href="catalogo.html" class="nc-card__link">
+              <div class="nc-card__top"><span class="nc-badge nc-badge--suscripcion">SUSCRIPCIÓN</span></div>
+              <div>
+                <h3 class="nc-card__title">Shorts México 2026</h3>
+                <p class="nc-card__meta">Festival Internacional de Cortometrajes</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="nc-card">
+            <div class="nc-card__poster" style="background: linear-gradient(135deg, #4b2d22, #171414);"></div>
+            <a href="catalogo.html" class="nc-card__link">
+              <div class="nc-card__top"><span class="nc-badge nc-badge--renta">RENTA $45</span></div>
+              <div>
+                <h3 class="nc-card__title">DOQUMENTA 2026</h3>
+                <p class="nc-card__meta">Documental · Querétaro</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="nc-card">
+            <div class="nc-card__poster" style="background: linear-gradient(135deg, #1f3d36, #131a18);"></div>
+            <a href="catalogo.html?acceso=gratis" class="nc-card__link">
+              <div class="nc-card__top"><span class="nc-badge nc-badge--gratis">GRATIS</span></div>
+              <div>
+                <h3 class="nc-card__title">Cine para Infancias</h3>
+                <p class="nc-card__meta">Historias para los más pequeños</p>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- 2. Colecciones Editorial (Tarjetas Póster Verticales 2:3) -->
+      <section class="nc-contenedor nc-section" aria-labelledby="titulo-colecciones">
+        <div class="nc-section__header">
+          <div>
+            <h2 id="titulo-colecciones" class="nc-section__title">Colecciones editoriales (Póster 2:3)</h2>
+            <p style="margin: 4px 0 0; color: var(--nc-text-muted); font-size: 14px;">
+              Variante vertical <code style="color: var(--nc-accent-yellow);">.nc-card--poster</code> reservada para colecciones y focos.
+            </p>
+          </div>
+        </div>
+
+        <div class="nc-grid-posters">
+          <article class="nc-card nc-card--poster">
+            <div class="nc-card__poster" style="background: linear-gradient(160deg, #544026 0%, #181512 100%);"></div>
+            <a href="catalogo.html" class="nc-card__link">
+              <div class="nc-card__top"><span class="nc-badge nc-badge--suscripcion">COLECCIÓN</span></div>
+              <div>
+                <h3 class="nc-card__title" style="font-size: 20px; line-height: 1.2;">Ganadoras del Ariel</h3>
+                <p class="nc-card__meta">18 películas premiadas</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="nc-card nc-card--poster">
+            <div class="nc-card__poster" style="background: linear-gradient(160deg, #422638 0%, #151217 100%);"></div>
+            <a href="catalogo.html" class="nc-card__link">
+              <div class="nc-card__top"><span class="nc-badge nc-badge--suscripcion">FOCO</span></div>
+              <div>
+                <h3 class="nc-card__title" style="font-size: 20px; line-height: 1.2;">Mujeres que hacen Nuestro Cine</h3>
+                <p class="nc-card__meta">24 directoras mexicanas</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="nc-card nc-card--poster">
+            <div class="nc-card__poster" style="background: linear-gradient(160deg, #2d3448 0%, #13151d 100%);"></div>
+            <a href="catalogo.html" class="nc-card__link">
+              <div class="nc-card__top"><span class="nc-badge nc-badge--gratis">GRATIS</span></div>
+              <div>
+                <h3 class="nc-card__title" style="font-size: 20px; line-height: 1.2;">Foco: Danae Reynaud</h3>
+                <p class="nc-card__meta">Retrospectiva especial</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="nc-card nc-card--poster">
+            <div class="nc-card__poster" style="background: linear-gradient(160deg, #243831 0%, #121716 100%);"></div>
+            <a href="catalogo.html" class="nc-card__link">
+              <div class="nc-card__top"><span class="nc-badge nc-badge--suscripcion">COLECCIÓN</span></div>
+              <div>
+                <h3 class="nc-card__title" style="font-size: 20px; line-height: 1.2;">Nuestro Cine Queer</h3>
+                <p class="nc-card__meta">15 títulos de diversidad</p>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="nc-footer">
+      <div class="nc-contenedor">
+        <div class="nc-footer__grid">
+          <div>
+            <img src="assets/img/logo-ncmx-blanco.webp" alt="Nuestro Cine MX" style="height: 26px; margin-bottom: 12px; display: block;" />
+            <p style="margin: 0; color: var(--nc-text-secondary); font-size: 14px;">
+              Contacto: <a href="mailto:contacto.nuestrocine@imcine.gob.mx" style="color: var(--nc-accent-yellow); text-decoration: none;">contacto.nuestrocine@imcine.gob.mx</a>
+            </p>
+            <div class="nc-footer__inst">
+              <span class="nc-inst-badge">Secretaría de Cultura</span>
+              <span class="nc-inst-badge">IMCINE</span>
+            </div>
+          </div>
+          <div>
+            <h3 style="margin: 0 0 12px; font-size: 16px; font-weight: 900;">Secciones</h3>
+            <ul class="nc-footer__links">
+              <li><a href="index.html">Inicio</a></li>
+              <li><a href="catalogo.html">Catálogo completo</a></li>
+              <li><a href="perfil.html">Suscripciones ($80 / $200 / $400 MN)</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="margin: 0 0 12px; font-size: 16px; font-weight: 900;">Apps</h3>
+            <div class="nc-apps-row">
+              <span class="nc-app-badge">Android</span>
+              <span class="nc-app-badge">iOS</span>
+              <span class="nc-app-badge">Android TV</span>
+            </div>
+          </div>
+        </div>
+        <div class="nc-footer__legal">
+          <span>Todos nuestros precios incluyen IVA. Cancela cuando quieras.</span>
+          <span>© 2026 Nuestro Cine MX · IMCINE</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
